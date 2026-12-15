@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.jpg" alt="free-design-vault — Scorpio Boyz Nex" width="100%">
+<img src="docs/hero-banner.jpg" alt="free-design-vault — neon blue vault interior, premium design deposits, $0 forever" width="100%">
 
 # free-design-vault
 
@@ -21,6 +21,22 @@ git clone https://github.com/scorpioboyznex/free-design-vault.git
 ```
 
 </div>
+
+## Demo — ultra motion previews
+
+<img src="docs/demo.gif" alt="Ultra motion previews: neon vault interior, neon city rain, chrome scorpion, perfume bottle neon" width="100%">
+
+▶ **[Watch the demo video (MP4, 720p)](docs/demo.mp4)** — every ultra deposit ships
+with a still, a 5-second motion preview, and honest provenance.
+
+## Showcase website
+
+<a href="https://free-design-vault-site.vercel.app"><img src="docs/showcase-desktop.jpg" alt="free-design-vault showcase website on desktop — 90 deposits, copy prompt 1-click" width="72%"></a>
+<a href="https://free-design-vault-site.vercel.app"><img src="docs/showcase-mobile.jpg" alt="free-design-vault showcase website on mobile" width="24%"></a>
+
+## Ultra gallery
+
+<img src="docs/collage-ultra.jpg" alt="Ultra gallery: neon city rain, chrome scorpion, perfume bottle neon, neon bridge night, electric motorcycle neon" width="100%">
 
 ## Website features
 
