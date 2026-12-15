@@ -1,0 +1,14 @@
+{
+  "name": "Neon Vault Interior",
+  "slug": "neon-vault-interior",
+  "category": "backgrounds",
+  "source_site": "Gemini Images (Nano Banana 3), cakarcadas account",
+  "source_url": "https://gemini.google.com",
+  "license": "AI-generated original (this repo, MIT for our prompt/composition; generated image marked AI)",
+  "attribution_required": false,
+  "ai_generated": true,
+  "ai_modified": false,
+  "downloaded": "2026-12-15",
+  "prompt": "Ultra realistic photograph of a futuristic bank vault interior at night, rows of numbered steel deposit boxes with glowing neon blue cyan edge lighting, reflective dark floor, cinematic depth of field, volumetric light haze, shot on a full-frame camera, 16:10 composition, no people, no text",
+  "notes": "Test asset #1 of the ultra pipeline. Still compressed to 1280x800. Photo-to-video preview (Omni 360p, 5s) pending; will be upscaled locally with ffmpeg."
+}

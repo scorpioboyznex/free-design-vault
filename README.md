@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="free-design-vault — Scorpio Boyz Nex" width="100%">
+<img src="assets/banner.jpg" alt="free-design-vault — Scorpio Boyz Nex" width="100%">
 
 # free-design-vault
 
@@ -10,7 +10,7 @@ Curated **free** website themes, original design prompts, backgrounds, inspirati
 every entry with a **clear license**, attribution rule, and verification date.
 
 ![License](https://img.shields.io/badge/license-MIT-22d3ee)
-![Entries](https://img.shields.io/badge/entries-63-22d3ee)
+![Entries](https://img.shields.io/badge/entries-64-22d3ee)
 ![Price](https://img.shields.io/badge/price-%240-22d3ee)
 ![CI](https://github.com/scorpioboyznex/free-design-vault/actions/workflows/ci.yml/badge.svg)
 
@@ -34,7 +34,7 @@ This vault is the free counter-move: **$0**, licenses stated up front, no guessi
 |---|---:|---|
 | [themes/](themes/) | 11 | Free website themes & starters, MIT first |
 | [prompts/](prompts/) | 13 | Original clean-room design prompts (more landing) |
-| [backgrounds/](backgrounds/) | 14 | Backgrounds, patterns, illustrations — linked to official sources |
+| [backgrounds/](backgrounds/) | 15 | Backgrounds, patterns, illustrations — linked to official sources |
 | [inspiration/](inspiration/) | 6 | Galleries to study (view-only, no asset reuse) |
 | [tools/](tools/) | 19 | Icons, fonts, optimizers — free design tooling |
 
@@ -46,7 +46,9 @@ source link, license, attribution rule, and verification date.
 1. **License unclear = not included.** No exceptions.
 2. **Prompts are original, clean-room.** Nothing copied from MotionSites, Jiro, VividSites,
    or any paywall.
-3. **External assets are linked, never rehosted.** Their own licenses apply.
+3. **External assets are linked, never rehosted** — except CC0 and our own
+   AI-generated originals in `assets/ultra/`, each with a `source.json`
+   provenance file and an honest AI/CC0 label.
 4. **No invented numbers.** Claims carry a source and a date.
 5. Inspiration galleries are **look-and-learn only** — no reuse rights to their assets.
 
@@ -58,6 +60,19 @@ recolored to Scorpio Boyz Nex neon blue, renamed `Neon*`, and made drop-in
 (no `@/lib/utils` dependency). Each adapted folder carries the upstream
 `LICENSE-asal` and a credit README stating exactly what changed.
 Non-MIT sources (React Bits, Animate.css) are catalog links only — never copied.
+
+
+## Ultra assets (new)
+
+Ultra-realistic stills, marked honestly. Test asset #1 is live; the batch
+follows only after the pipeline (still → 5s photo-to-video at lowest
+resolution → local upscale) is proven end to end.
+
+| Preview | Asset | License |
+|---|---|---|
+| <img src="assets/ultra/neon-vault-interior/poster.jpg" width="320"> | [Neon Vault Interior](assets/ultra/neon-vault-interior/) — futuristic bank vault, neon blue deposit boxes, 1280×800 | AI-generated original (Nano Banana 3, our prompt), marked AI |
+
+Index: [`assets/ultra/MANIFEST.json`](assets/ultra/MANIFEST.json).
 
 ## Sister tools
 

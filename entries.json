@@ -639,5 +639,15 @@
     "verified": "2026-12-15",
     "description": "Prompt tipografi editorial dokumen deklasifikasi dengan bar redaksi hitam yang terbuka saat scroll.",
     "source": "original"
+  },
+  {
+    "name": "Neon Vault Interior (Ultra Asset)",
+    "category": "backgrounds",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/assets/ultra/neon-vault-interior",
+    "license": "AI-generated original, marked AI (prompt/composition MIT, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Ultra-realistic futuristic bank vault interior still, neon blue cyan deposit boxes, 1280x800. AI-generated with Nano Banana 3 from our own prompt; provenance in source.json.",
+    "source": "original-ai"
   }
 ]
