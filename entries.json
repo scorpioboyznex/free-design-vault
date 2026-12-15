@@ -358,5 +358,186 @@
     "verified": "2026-12-15",
     "description": "SVG optimizer in the browser.",
     "source": "external"
+  },
+  {
+    "name": "NeonAnimatedGrid",
+    "category": "backgrounds",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neon-animated-grid",
+    "license": "MIT (adapted from Magic UI)",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "Neon-blue edition of Magic UI AnimatedGridPattern, modified and ready to use.",
+    "source": "adapted",
+    "upstream": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "NeonDotPattern",
+    "category": "backgrounds",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neon-dot-pattern",
+    "license": "MIT (adapted from Magic UI)",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "Neon-blue edition of Magic UI DotPattern, modified and ready to use.",
+    "source": "adapted",
+    "upstream": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "NeonRetroGrid",
+    "category": "backgrounds",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neon-retro-grid",
+    "license": "MIT (adapted from Magic UI)",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "Neon-blue edition of Magic UI RetroGrid, modified and ready to use.",
+    "source": "adapted",
+    "upstream": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "NeonMeteors",
+    "category": "backgrounds",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neon-meteors",
+    "license": "MIT (adapted from Magic UI)",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "Neon-blue edition of Magic UI Meteors, modified and ready to use.",
+    "source": "adapted",
+    "upstream": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "NeonFlickeringGrid",
+    "category": "backgrounds",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neon-flickering-grid",
+    "license": "MIT (adapted from Magic UI)",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "Neon-blue edition of Magic UI FlickeringGrid, modified and ready to use.",
+    "source": "adapted",
+    "upstream": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "NeonBorderBeam",
+    "category": "tools",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-border-beam",
+    "license": "MIT (adapted from Magic UI)",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "Neon-blue edition of Magic UI BorderBeam, modified and ready to use.",
+    "source": "adapted",
+    "upstream": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "NeonVaultCard",
+    "category": "tools",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-gradient-card",
+    "license": "MIT (adapted from Magic UI)",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "Neon-blue edition of Magic UI NeonGradientCard, modified and ready to use.",
+    "source": "adapted",
+    "upstream": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "NeonMarquee",
+    "category": "tools",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-marquee",
+    "license": "MIT (adapted from Magic UI)",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "Neon-blue edition of Magic UI Marquee, modified and ready to use.",
+    "source": "adapted",
+    "upstream": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "NeonTextShimmer",
+    "category": "tools",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-text-shimmer",
+    "license": "MIT (adapted from Motion Primitives)",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "Neon-blue edition of Motion Primitives TextShimmer, modified and ready to use.",
+    "source": "adapted",
+    "upstream": "https://github.com/ibelick/motion-primitives"
+  },
+  {
+    "name": "NeonBorderTrail",
+    "category": "tools",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-border-trail",
+    "license": "MIT (adapted from Motion Primitives)",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "Neon-blue edition of Motion Primitives BorderTrail, modified and ready to use.",
+    "source": "adapted",
+    "upstream": "https://github.com/ibelick/motion-primitives"
+  },
+  {
+    "name": "NeonGlowEffect",
+    "category": "tools",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-glow-effect",
+    "license": "MIT (adapted from Motion Primitives)",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "Neon-blue edition of Motion Primitives GlowEffect, modified and ready to use.",
+    "source": "adapted",
+    "upstream": "https://github.com/ibelick/motion-primitives"
+  },
+  {
+    "name": "Magic UI",
+    "category": "tools",
+    "url": "https://magicui.design",
+    "license": "MIT",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "Animated React components; several adapted in this vault with attribution.",
+    "source": "external"
+  },
+  {
+    "name": "Motion Primitives",
+    "category": "tools",
+    "url": "https://motion-primitives.com",
+    "license": "MIT",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "Motion components for React; several adapted in this vault with attribution.",
+    "source": "external"
+  },
+  {
+    "name": "HyperUI",
+    "category": "themes",
+    "url": "https://www.hyperui.dev",
+    "license": "MIT",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Free Tailwind CSS components.",
+    "source": "external"
+  },
+  {
+    "name": "Open Props",
+    "category": "tools",
+    "url": "https://open-props.style",
+    "license": "MIT",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "CSS custom properties design tokens.",
+    "source": "external"
+  },
+  {
+    "name": "React Bits",
+    "category": "tools",
+    "url": "https://www.reactbits.dev",
+    "license": "MIT + Commons Clause (catalog only — not copied)",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "Animated components; license restricts resale/redistribution, so linked only.",
+    "source": "external"
+  },
+  {
+    "name": "Animate.css",
+    "category": "tools",
+    "url": "https://animate.style",
+    "license": "Hippocratic License 2.1 (catalog only — not copied)",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "CSS animations; non-MIT license, linked only.",
+    "source": "external"
   }
 ]

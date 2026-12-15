@@ -1,4 +1,4 @@
-# Backgrounds (9 entries)
+# Backgrounds (14 entries)
 
 | Name | License | Attribution | Verified | What it is |
 |---|---|---|---|---|
@@ -11,3 +11,8 @@
 | [Hero Patterns](https://heropatterns.com) | CC BY 4.0 | Required | 2026-12-15 | Repeatable SVG background patterns; attribution required. |
 | [unDraw](https://undraw.co/license) | unDraw License (free, no attribution) | Not required | 2026-12-15 | Open-source illustrations, recolorable. |
 | [Open Peeps](https://www.openpeeps.com) | CC0 | Not required | 2026-12-15 | Hand-drawn people illustration library. |
+| [NeonAnimatedGrid](https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neon-animated-grid) | MIT (adapted from Magic UI) | Required | 2026-12-15 | Neon-blue edition of Magic UI AnimatedGridPattern, modified and ready to use. |
+| [NeonDotPattern](https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neon-dot-pattern) | MIT (adapted from Magic UI) | Required | 2026-12-15 | Neon-blue edition of Magic UI DotPattern, modified and ready to use. |
+| [NeonRetroGrid](https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neon-retro-grid) | MIT (adapted from Magic UI) | Required | 2026-12-15 | Neon-blue edition of Magic UI RetroGrid, modified and ready to use. |
+| [NeonMeteors](https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neon-meteors) | MIT (adapted from Magic UI) | Required | 2026-12-15 | Neon-blue edition of Magic UI Meteors, modified and ready to use. |
+| [NeonFlickeringGrid](https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neon-flickering-grid) | MIT (adapted from Magic UI) | Required | 2026-12-15 | Neon-blue edition of Magic UI FlickeringGrid, modified and ready to use. |

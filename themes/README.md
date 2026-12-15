@@ -1,4 +1,4 @@
-# Themes (10 entries)
+# Themes (11 entries)
 
 | Name | License | Attribution | Verified | What it is |
 |---|---|---|---|---|
@@ -12,3 +12,4 @@
 | [Hugo PaperMod](https://github.com/adityatelange/hugo-PaperMod) | MIT | Not required | 2026-12-15 | Fast Hugo theme, dark mode, search. |
 | [Nextra](https://nextra.site) | MIT | Not required | 2026-12-15 | Next.js docs/blog framework theme. |
 | [Astro Starlight](https://starlight.astro.build) | MIT | Not required | 2026-12-15 | Documentation theme for Astro. |
+| [HyperUI](https://www.hyperui.dev) | MIT | Not required | 2026-12-15 | Free Tailwind CSS components. |
