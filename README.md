@@ -10,7 +10,7 @@ Curated **free** website themes, original design prompts, backgrounds, inspirati
 every entry with a **clear license**, attribution rule, and verification date.
 
 ![License](https://img.shields.io/badge/license-MIT-22d3ee)
-![Entries](https://img.shields.io/badge/entries-79-22d3ee)
+![Entries](https://img.shields.io/badge/entries-90-22d3ee)
 ![Price](https://img.shields.io/badge/price-%240-22d3ee)
 ![CI](https://github.com/scorpioboyznex/free-design-vault/actions/workflows/ci.yml/badge.svg)
 
@@ -75,6 +75,17 @@ resolution (360p) → local upscale.
 | Preview | Asset | License |
 |---|---|---|
 | <img src="assets/ultra/neon-vault-interior/poster.jpg" width="240"> | [Neon Vault Interior](assets/ultra/neon-vault-interior/) | AI-generated original (marked AI; prompt/composition MIT) |
+| <img src="assets/ultra/neon-city-rain/poster.jpg" width="240"> | [Neon City Rain](assets/ultra/neon-city-rain/) | AI-generated original (marked AI; prompt/composition MIT) |
+| <img src="assets/ultra/brushed-steel-macro/poster.jpg" width="240"> | [Brushed Steel Macro](assets/ultra/brushed-steel-macro/) | AI-generated original (marked AI; prompt/composition MIT) |
+| <img src="assets/ultra/glass-data-vault/poster.jpg" width="240"> | [Glass Data Vault](assets/ultra/glass-data-vault/) | AI-generated original (marked AI; prompt/composition MIT) |
+| <img src="assets/ultra/perfume-bottle-neon/poster.jpg" width="240"> | [Perfume Bottle Neon](assets/ultra/perfume-bottle-neon/) | AI-generated original (marked AI; prompt/composition MIT) |
+| <img src="assets/ultra/observatory-night/poster.jpg" width="240"> | [Observatory Night](assets/ultra/observatory-night/) | AI-generated original (marked AI; prompt/composition MIT) |
+| <img src="assets/ultra/chrome-scorpion/poster.jpg" width="240"> | [Chrome Scorpion](assets/ultra/chrome-scorpion/) | AI-generated original (marked AI; prompt/composition MIT) |
+| <img src="assets/ultra/neon-cafe-rain/poster.jpg" width="240"> | [Neon Cafe Rain](assets/ultra/neon-cafe-rain/) | AI-generated original (marked AI; prompt/composition MIT) |
+| <img src="assets/ultra/neon-bridge-night/poster.jpg" width="240"> | [Neon Bridge Night](assets/ultra/neon-bridge-night/) | AI-generated original (marked AI; prompt/composition MIT) |
+| <img src="assets/ultra/electric-motorcycle-neon/poster.jpg" width="240"> | [Electric Motorcycle Neon](assets/ultra/electric-motorcycle-neon/) | AI-generated original (marked AI; prompt/composition MIT) |
+| <img src="assets/ultra/villa-pool-dusk/poster.jpg" width="240"> | [Villa Pool Dusk](assets/ultra/villa-pool-dusk/) | AI-generated original (marked AI; prompt/composition MIT) |
+| <img src="assets/ultra/control-room-neon/poster.jpg" width="240"> | [Control Room Neon](assets/ultra/control-room-neon/) | AI-generated original (marked AI; prompt/composition MIT) |
 | <img src="assets/ultra/blue-metal-plate/poster.jpg" width="240"> | [Blue Metal Plate Texture (CC0)](assets/ultra/blue-metal-plate/) | CC0 1.0 (Poly Haven) |
 | <img src="assets/ultra/brushed-concrete/poster.jpg" width="240"> | [Brushed Concrete Texture (CC0)](assets/ultra/brushed-concrete/) | CC0 1.0 (Poly Haven) |
 | <img src="assets/ultra/marble-01/poster.jpg" width="240"> | [Marble 01 Texture (CC0)](assets/ultra/marble-01/) | CC0 1.0 (Poly Haven) |

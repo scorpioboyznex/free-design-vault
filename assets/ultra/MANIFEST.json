@@ -226,5 +226,148 @@
       "3d/scorpion/preview.png",
       "3d/scorpion/source.json"
     ]
+  },
+  {
+    "slug": "neon-city-rain",
+    "name": "Neon City Rain",
+    "category": "backgrounds",
+    "license": "AI-generated original (marked AI; prompt/composition MIT)",
+    "source": "Nano Banana 3 via Gemini Images, 2026-12-15",
+    "ai_generated": true,
+    "files": [
+      "neon-city-rain/still.jpg",
+      "neon-city-rain/poster.jpg",
+      "neon-city-rain/source.json"
+    ]
+  },
+  {
+    "slug": "brushed-steel-macro",
+    "name": "Brushed Steel Macro",
+    "category": "backgrounds",
+    "license": "AI-generated original (marked AI; prompt/composition MIT)",
+    "source": "Nano Banana 3 via Gemini Images, 2026-12-15",
+    "ai_generated": true,
+    "files": [
+      "brushed-steel-macro/still.jpg",
+      "brushed-steel-macro/poster.jpg",
+      "brushed-steel-macro/source.json"
+    ]
+  },
+  {
+    "slug": "glass-data-vault",
+    "name": "Glass Data Vault",
+    "category": "backgrounds",
+    "license": "AI-generated original (marked AI; prompt/composition MIT)",
+    "source": "Nano Banana 3 via Gemini Images, 2026-12-15",
+    "ai_generated": true,
+    "files": [
+      "glass-data-vault/still.jpg",
+      "glass-data-vault/poster.jpg",
+      "glass-data-vault/source.json"
+    ]
+  },
+  {
+    "slug": "perfume-bottle-neon",
+    "name": "Perfume Bottle Neon",
+    "category": "backgrounds",
+    "license": "AI-generated original (marked AI; prompt/composition MIT)",
+    "source": "Nano Banana 3 via Gemini Images, 2026-12-15",
+    "ai_generated": true,
+    "files": [
+      "perfume-bottle-neon/still.jpg",
+      "perfume-bottle-neon/poster.jpg",
+      "perfume-bottle-neon/source.json"
+    ]
+  },
+  {
+    "slug": "observatory-night",
+    "name": "Observatory Night",
+    "category": "backgrounds",
+    "license": "AI-generated original (marked AI; prompt/composition MIT)",
+    "source": "Hydrogen High (Neon/Nano Banana 3 busy at generation time) via Gemini Images, 2026-12-15",
+    "ai_generated": true,
+    "files": [
+      "observatory-night/still.jpg",
+      "observatory-night/poster.jpg",
+      "observatory-night/source.json"
+    ]
+  },
+  {
+    "slug": "chrome-scorpion",
+    "name": "Chrome Scorpion",
+    "category": "backgrounds",
+    "license": "AI-generated original (marked AI; prompt/composition MIT)",
+    "source": "Nano Banana 3 via Gemini Images, 2026-12-15",
+    "ai_generated": true,
+    "files": [
+      "chrome-scorpion/still.jpg",
+      "chrome-scorpion/poster.jpg",
+      "chrome-scorpion/source.json"
+    ]
+  },
+  {
+    "slug": "neon-cafe-rain",
+    "name": "Neon Cafe Rain",
+    "category": "backgrounds",
+    "license": "AI-generated original (marked AI; prompt/composition MIT)",
+    "source": "Nano Banana 3 via Gemini Images, 2026-12-15",
+    "ai_generated": true,
+    "files": [
+      "neon-cafe-rain/still.jpg",
+      "neon-cafe-rain/poster.jpg",
+      "neon-cafe-rain/source.json"
+    ]
+  },
+  {
+    "slug": "neon-bridge-night",
+    "name": "Neon Bridge Night",
+    "category": "backgrounds",
+    "license": "AI-generated original (marked AI; prompt/composition MIT)",
+    "source": "Nano Banana 3 via Gemini Images, 2026-12-15",
+    "ai_generated": true,
+    "files": [
+      "neon-bridge-night/still.jpg",
+      "neon-bridge-night/poster.jpg",
+      "neon-bridge-night/source.json"
+    ]
+  },
+  {
+    "slug": "electric-motorcycle-neon",
+    "name": "Electric Motorcycle Neon",
+    "category": "backgrounds",
+    "license": "AI-generated original (marked AI; prompt/composition MIT)",
+    "source": "Nano Banana 3 via Gemini Images, 2026-12-15",
+    "ai_generated": true,
+    "files": [
+      "electric-motorcycle-neon/still.jpg",
+      "electric-motorcycle-neon/poster.jpg",
+      "electric-motorcycle-neon/source.json"
+    ]
+  },
+  {
+    "slug": "villa-pool-dusk",
+    "name": "Villa Pool Dusk",
+    "category": "backgrounds",
+    "license": "AI-generated original (marked AI; prompt/composition MIT)",
+    "source": "Nano Banana 3 via Gemini Images, 2026-12-15",
+    "ai_generated": true,
+    "files": [
+      "villa-pool-dusk/still.jpg",
+      "villa-pool-dusk/poster.jpg",
+      "villa-pool-dusk/source.json"
+    ]
+  },
+  {
+    "slug": "control-room-neon",
+    "name": "Control Room Neon",
+    "category": "backgrounds",
+    "license": "AI-generated original (marked AI; prompt/composition MIT)",
+    "source": "Nano Banana 3 via Gemini Images, 2026-12-15",
+    "ai_generated": true,
+    "files": [
+      "control-room-neon/still.jpg",
+      "control-room-neon/poster.jpg",
+      "control-room-neon/source.json"
+    ]
   }
 ]

@@ -1,0 +1,14 @@
+{
+  "name": "Chrome Scorpion",
+  "slug": "chrome-scorpion",
+  "category": "backgrounds",
+  "source_site": "Gemini Images (Nano Banana 3), cakarcadas account",
+  "source_url": "https://gemini.google.com",
+  "license": "AI-generated original (this repo, MIT for our prompt/composition; generated image marked AI)",
+  "attribution_required": false,
+  "ai_generated": true,
+  "ai_modified": false,
+  "downloaded": "2026-12-15",
+  "notes": "Ultra pipeline batch 2026-12-15 (0 Flow credits). Still compressed to 1280x800, metadata stripped. Photo-to-video preview (Omni 360p, 5s) in progress; will be upscaled locally with ffmpeg.",
+  "prompt": "Ultra realistic photograph of a scorpion sculpture made of dark chrome and glowing neon blue glass on a black pedestal, museum spotlight, dramatic"
+}
