@@ -1,0 +1,36 @@
+{
+  "id": "topographic-isobar-field",
+  "title": "Topographic Isobar Field",
+  "description": "Prompt background garis kontur topografi SVG yang melayang parallax dengan panel konten solid.",
+  "category": "prompts",
+  "subcategory": "background",
+  "industry": [
+    "Web Design",
+    "Landing Pages"
+  ],
+  "tone": "cartographic-ambient",
+  "price": "free",
+  "license": "MIT",
+  "stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "compatible_with": [
+    "Cursor",
+    "Claude Code",
+    "Lovable",
+    "Bolt",
+    "v0",
+    "Gemini"
+  ],
+  "deliverables": {
+    "has_prompt": true,
+    "has_design_md": true,
+    "has_source_code": false,
+    "has_live_preview": false
+  },
+  "links": {},
+  "added_at": "2026-12-15",
+  "verified": "2026-12-15"
+}

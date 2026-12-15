@@ -539,5 +539,105 @@
     "verified": "2026-12-15",
     "description": "CSS animations; non-MIT license, linked only.",
     "source": "external"
+  },
+  {
+    "name": "Split-Flap Departure Masthead",
+    "category": "prompts",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/split-flap-departure-masthead",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Prompt hero papan keberangkatan kereta split-flap dengan tile huruf berputar, timetable mono, dan aksen amber.",
+    "source": "original"
+  },
+  {
+    "name": "Vernier Drafting Table Hero",
+    "category": "prompts",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/vernier-drafting-table-hero",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Prompt hero meja gambar arsitektur dengan grid hairline, garis dimensi beranimasi, dan rail spesifikasi.",
+    "source": "original"
+  },
+  {
+    "name": "Topographic Isobar Field",
+    "category": "prompts",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/topographic-isobar-field",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Prompt background garis kontur topografi SVG yang melayang parallax dengan panel konten solid.",
+    "source": "original"
+  },
+  {
+    "name": "Phosphor Sonar Polar Grid",
+    "category": "prompts",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/phosphor-sonar-polar-grid",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Prompt background grid polar sonar dengan sweep cyan berputar dan blip marker berlabel koordinat.",
+    "source": "original"
+  },
+  {
+    "name": "Isometric Glass Vault Stack",
+    "category": "prompts",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/isometric-glass-vault-stack",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Prompt showcase 3D CSS murni: tumpukan slab kaca isometrik yang miring mengikuti pointer.",
+    "source": "original"
+  },
+  {
+    "name": "Gyroscopic Brass Astrolabe Stage",
+    "category": "prompts",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/gyroscopic-brass-astrolabe-stage",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Prompt centerpiece 3D cincin astrolabe kuningan berputar multi-sumbu dengan label derajat.",
+    "source": "original"
+  },
+  {
+    "name": "Archival Curtain Index Reveal",
+    "category": "prompts",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/archival-curtain-index-reveal",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Prompt showcase scroll dengan tirai arsip oxblood yang terangkat mengungkap judul proyek per baris.",
+    "source": "original"
+  },
+  {
+    "name": "Horizontal Telemetry Filmstrip",
+    "category": "prompts",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/horizontal-telemetry-filmstrip",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Prompt filmstrip horizontal scroll-driven berisi panel telemetri, sparkline SVG, dan progress hairline.",
+    "source": "original"
+  },
+  {
+    "name": "Kinetic Variable-Weight Manifesto",
+    "category": "prompts",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/kinetic-variable-weight-manifesto",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Prompt manifesto tipografi variable-font dengan gelombang bobot huruf dan satu kata vermilion.",
+    "source": "original"
+  },
+  {
+    "name": "Stencil Redaction Declassifier",
+    "category": "prompts",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/stencil-redaction-declassifier",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Prompt tipografi editorial dokumen deklasifikasi dengan bar redaksi hitam yang terbuka saat scroll.",
+    "source": "original"
   }
 ]

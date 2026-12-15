@@ -1,0 +1,36 @@
+{
+  "id": "gyroscopic-brass-astrolabe-stage",
+  "title": "Gyroscopic Brass Astrolabe Stage",
+  "description": "Prompt centerpiece 3D cincin astrolabe kuningan berputar multi-sumbu dengan label derajat.",
+  "category": "prompts",
+  "subcategory": "3d",
+  "industry": [
+    "Web Design",
+    "Landing Pages"
+  ],
+  "tone": "brass-astrolabe",
+  "price": "free",
+  "license": "MIT",
+  "stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "compatible_with": [
+    "Cursor",
+    "Claude Code",
+    "Lovable",
+    "Bolt",
+    "v0",
+    "Gemini"
+  ],
+  "deliverables": {
+    "has_prompt": true,
+    "has_design_md": true,
+    "has_source_code": false,
+    "has_live_preview": false
+  },
+  "links": {},
+  "added_at": "2026-12-15",
+  "verified": "2026-12-15"
+}

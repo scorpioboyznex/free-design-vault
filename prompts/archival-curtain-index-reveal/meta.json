@@ -1,0 +1,36 @@
+{
+  "id": "archival-curtain-index-reveal",
+  "title": "Archival Curtain Index Reveal",
+  "description": "Prompt showcase scroll dengan tirai arsip oxblood yang terangkat mengungkap judul proyek per baris.",
+  "category": "prompts",
+  "subcategory": "scroll",
+  "industry": [
+    "Web Design",
+    "Landing Pages"
+  ],
+  "tone": "archival-editorial",
+  "price": "free",
+  "license": "MIT",
+  "stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "compatible_with": [
+    "Cursor",
+    "Claude Code",
+    "Lovable",
+    "Bolt",
+    "v0",
+    "Gemini"
+  ],
+  "deliverables": {
+    "has_prompt": true,
+    "has_design_md": true,
+    "has_source_code": false,
+    "has_live_preview": false
+  },
+  "links": {},
+  "added_at": "2026-12-15",
+  "verified": "2026-12-15"
+}

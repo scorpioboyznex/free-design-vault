@@ -1,0 +1,36 @@
+{
+  "id": "split-flap-departure-masthead",
+  "title": "Split-Flap Departure Masthead",
+  "description": "Prompt hero papan keberangkatan kereta split-flap dengan tile huruf berputar, timetable mono, dan aksen amber.",
+  "category": "prompts",
+  "subcategory": "hero",
+  "industry": [
+    "Web Design",
+    "Landing Pages"
+  ],
+  "tone": "industrial-transit",
+  "price": "free",
+  "license": "MIT",
+  "stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "compatible_with": [
+    "Cursor",
+    "Claude Code",
+    "Lovable",
+    "Bolt",
+    "v0",
+    "Gemini"
+  ],
+  "deliverables": {
+    "has_prompt": true,
+    "has_design_md": true,
+    "has_source_code": false,
+    "has_live_preview": false
+  },
+  "links": {},
+  "added_at": "2026-12-15",
+  "verified": "2026-12-15"
+}

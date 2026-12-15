@@ -1,0 +1,36 @@
+{
+  "id": "isometric-glass-vault-stack",
+  "title": "Isometric Glass Vault Stack",
+  "description": "Prompt showcase 3D CSS murni: tumpukan slab kaca isometrik yang miring mengikuti pointer.",
+  "category": "prompts",
+  "subcategory": "3d",
+  "industry": [
+    "Web Design",
+    "Landing Pages"
+  ],
+  "tone": "glass-isometric",
+  "price": "free",
+  "license": "MIT",
+  "stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "compatible_with": [
+    "Cursor",
+    "Claude Code",
+    "Lovable",
+    "Bolt",
+    "v0",
+    "Gemini"
+  ],
+  "deliverables": {
+    "has_prompt": true,
+    "has_design_md": true,
+    "has_source_code": false,
+    "has_live_preview": false
+  },
+  "links": {},
+  "added_at": "2026-12-15",
+  "verified": "2026-12-15"
+}

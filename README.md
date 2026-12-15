@@ -10,7 +10,7 @@ Curated **free** website themes, original design prompts, backgrounds, inspirati
 every entry with a **clear license**, attribution rule, and verification date.
 
 ![License](https://img.shields.io/badge/license-MIT-22d3ee)
-![Entries](https://img.shields.io/badge/entries-53-22d3ee)
+![Entries](https://img.shields.io/badge/entries-63-22d3ee)
 ![Price](https://img.shields.io/badge/price-%240-22d3ee)
 ![CI](https://github.com/scorpioboyznex/free-design-vault/actions/workflows/ci.yml/badge.svg)
 
@@ -31,7 +31,7 @@ This vault is the free counter-move: **$0**, licenses stated up front, no guessi
 | Category | Entries | What you get |
 |---|---:|---|
 | [themes/](themes/) | 11 | Free website themes & starters, MIT first |
-| [prompts/](prompts/) | 3 | Original clean-room design prompts (more landing) |
+| [prompts/](prompts/) | 13 | Original clean-room design prompts (more landing) |
 | [backgrounds/](backgrounds/) | 14 | Backgrounds, patterns, illustrations — linked to official sources |
 | [inspiration/](inspiration/) | 6 | Galleries to study (view-only, no asset reuse) |
 | [tools/](tools/) | 19 | Icons, fonts, optimizers — free design tooling |
