@@ -4,7 +4,7 @@
 
 # free-design-vault
 
-**Stop paying $399 for design prompts.**
+**Stop paying $299 for design prompts.**
 
 Curated **free** website themes, original design prompts, backgrounds, inspiration and tools —
 every entry with a **clear license**, attribution rule, and verification date.
@@ -31,8 +31,8 @@ git clone https://github.com/scorpioboyznex/free-design-vault.git
 
 ## Why this exists
 
-Design prompt libraries went paywall: MotionSites lifetime **$399** (only 3 prompts free),
-Jiro **$209**, VividSites **$99** — prices noted 15 Dec 2026, check their sites for current pricing.
+Design prompt libraries went paywall: MotionSites lifetime **$299 sale** (list $599) (only 3 prompts free),
+Jiro **$209**, VividSites **$49 sale** (list $99) — prices noted 15 Dec 2026, check their sites for current pricing.
 This vault is the free counter-move: **$0**, licenses stated up front, no guessing.
 
 ## What's inside
