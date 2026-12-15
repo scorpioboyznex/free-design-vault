@@ -14,6 +14,8 @@ every entry with a **clear license**, attribution rule, and verification date.
 ![Price](https://img.shields.io/badge/price-%240-22d3ee)
 ![CI](https://github.com/scorpioboyznex/free-design-vault/actions/workflows/ci.yml/badge.svg)
 
+**Live showcase with video previews:** https://free-design-vault-site.vercel.app
+
 ```bash
 git clone https://github.com/scorpioboyznex/free-design-vault.git
 ```
