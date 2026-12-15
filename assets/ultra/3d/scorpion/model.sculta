@@ -1,0 +1,8 @@
+body = sphere(0.55, segs=32) | scale(1.5,0.8,0.55) | mat("obsidian", color=(0.08,0.12,0.20), metallic=0.85, roughness=0.25) | move(0,0,0.45)
+head = sphere(0.32, segs=24) | scale(1.1,0.9,0.6) | mat("obsidian", color=(0.08,0.12,0.20), metallic=0.85, roughness=0.25) | move(0.85,0,0.45)
+claw_l = sphere(0.3, segs=24) | scale(1.5,0.7,0.5) | mat("neon_glass", color=(0.05,0.6,0.95), emissive=(0.02,0.35,0.6), metallic=0.4, roughness=0.15) | rot(0,0,25) | move(1.35,0.5,0.4)
+claw_r = sphere(0.3, segs=24) | scale(1.5,0.7,0.5) | mat("neon_glass", color=(0.05,0.6,0.95), emissive=(0.02,0.35,0.6), metallic=0.4, roughness=0.15) | rot(0,0,-25) | move(1.35,-0.5,0.4)
+tail = tube([(-0.7,0,0.5),(-1.2,0,0.75),(-1.45,0,1.2),(-1.25,0,1.65),(-0.85,0,1.9)], r=0.13) | mat("obsidian", color=(0.08,0.12,0.20), metallic=0.85, roughness=0.25)
+sting = cone(0.14, 0.01, 0.45, segs=16) | mat("neon", color=(0.05,0.75,1.0), emissive=(0.05,0.75,1.0)) | rot(0,55,0) | move(-0.62,0,1.98)
+leg = tube([(0.3,0.35,0.4),(0.35,0.85,0.55),(0.3,1.15,0.05)], r=0.06) | mat("obsidian", color=(0.08,0.12,0.20), metallic=0.85, roughness=0.25) | array(3, step=(-0.45,0,0))
+leg_r = tube([(0.3,-0.35,0.4),(0.35,-0.85,0.55),(0.3,-1.15,0.05)], r=0.06) | mat("obsidian", color=(0.08,0.12,0.20), metallic=0.85, roughness=0.25) | array(3, step=(-0.45,0,0))

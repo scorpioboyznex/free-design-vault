@@ -14,5 +14,217 @@
       "neon-vault-interior/preview-upscaled.mp4"
     ],
     "video": "Omni 1.2 Flash photo-to-video 360p 5s (5 Flow credits, 2026-12-15), upscaled locally to 1280x720 ffmpeg lanczos+unsharp"
+  },
+  {
+    "slug": "blue-metal-plate",
+    "name": "Blue Metal Plate Texture (CC0)",
+    "category": "backgrounds",
+    "license": "CC0 1.0 (Poly Haven)",
+    "source": "https://polyhaven.com/a/blue_metal_plate",
+    "ai_generated": false,
+    "files": [
+      "blue-metal-plate/diffuse.jpg",
+      "blue-metal-plate/rough.jpg",
+      "blue-metal-plate/normal.jpg",
+      "blue-metal-plate/poster.jpg",
+      "blue-metal-plate/source.json"
+    ]
+  },
+  {
+    "slug": "brushed-concrete",
+    "name": "Brushed Concrete Texture (CC0)",
+    "category": "backgrounds",
+    "license": "CC0 1.0 (Poly Haven)",
+    "source": "https://polyhaven.com/a/brushed_concrete",
+    "ai_generated": false,
+    "files": [
+      "brushed-concrete/diffuse.jpg",
+      "brushed-concrete/rough.jpg",
+      "brushed-concrete/normal.jpg",
+      "brushed-concrete/poster.jpg",
+      "brushed-concrete/source.json"
+    ]
+  },
+  {
+    "slug": "marble-01",
+    "name": "Marble 01 Texture (CC0)",
+    "category": "backgrounds",
+    "license": "CC0 1.0 (Poly Haven)",
+    "source": "https://polyhaven.com/a/marble_01",
+    "ai_generated": false,
+    "files": [
+      "marble-01/diffuse.jpg",
+      "marble-01/rough.jpg",
+      "marble-01/normal.jpg",
+      "marble-01/poster.jpg",
+      "marble-01/source.json"
+    ]
+  },
+  {
+    "slug": "granite-tile",
+    "name": "Granite Tile Texture (CC0)",
+    "category": "backgrounds",
+    "license": "CC0 1.0 (Poly Haven)",
+    "source": "https://polyhaven.com/a/granite_tile",
+    "ai_generated": false,
+    "files": [
+      "granite-tile/diffuse.jpg",
+      "granite-tile/rough.jpg",
+      "granite-tile/normal.jpg",
+      "granite-tile/poster.jpg",
+      "granite-tile/source.json"
+    ]
+  },
+  {
+    "slug": "slate-floor",
+    "name": "Slate Floor Texture (CC0)",
+    "category": "backgrounds",
+    "license": "CC0 1.0 (Poly Haven)",
+    "source": "https://polyhaven.com/a/slate_floor",
+    "ai_generated": false,
+    "files": [
+      "slate-floor/diffuse.jpg",
+      "slate-floor/rough.jpg",
+      "slate-floor/normal.jpg",
+      "slate-floor/poster.jpg",
+      "slate-floor/source.json"
+    ]
+  },
+  {
+    "slug": "corrugated-iron",
+    "name": "Corrugated Iron Texture (CC0)",
+    "category": "backgrounds",
+    "license": "CC0 1.0 (Poly Haven)",
+    "source": "https://polyhaven.com/a/corrugated_iron",
+    "ai_generated": false,
+    "files": [
+      "corrugated-iron/diffuse.jpg",
+      "corrugated-iron/rough.jpg",
+      "corrugated-iron/normal.jpg",
+      "corrugated-iron/poster.jpg",
+      "corrugated-iron/source.json"
+    ]
+  },
+  {
+    "slug": "rusty-metal",
+    "name": "Rusty Metal Texture (CC0)",
+    "category": "backgrounds",
+    "license": "CC0 1.0 (Poly Haven)",
+    "source": "https://polyhaven.com/a/rusty_metal",
+    "ai_generated": false,
+    "files": [
+      "rusty-metal/diffuse.jpg",
+      "rusty-metal/rough.jpg",
+      "rusty-metal/normal.jpg",
+      "rusty-metal/poster.jpg",
+      "rusty-metal/source.json"
+    ]
+  },
+  {
+    "slug": "blue-floor-tiles-01",
+    "name": "Blue Floor Tiles 01 Texture (CC0)",
+    "category": "backgrounds",
+    "license": "CC0 1.0 (Poly Haven)",
+    "source": "https://polyhaven.com/a/blue_floor_tiles_01",
+    "ai_generated": false,
+    "files": [
+      "blue-floor-tiles-01/diffuse.jpg",
+      "blue-floor-tiles-01/rough.jpg",
+      "blue-floor-tiles-01/normal.jpg",
+      "blue-floor-tiles-01/poster.jpg",
+      "blue-floor-tiles-01/source.json"
+    ]
+  },
+  {
+    "slug": "cobblestone-street-night",
+    "name": "Cobblestone Street Night HDRI (CC0)",
+    "category": "backgrounds",
+    "license": "CC0 1.0 (Poly Haven)",
+    "source": "https://polyhaven.com/a/cobblestone_street_night",
+    "ai_generated": false,
+    "files": [
+      "cobblestone-street-night/hdri-1k.hdr",
+      "cobblestone-street-night/source.json"
+    ]
+  },
+  {
+    "slug": "blue-photo-studio",
+    "name": "Blue Photo Studio HDRI (CC0)",
+    "category": "backgrounds",
+    "license": "CC0 1.0 (Poly Haven)",
+    "source": "https://polyhaven.com/a/blue_photo_studio",
+    "ai_generated": false,
+    "files": [
+      "blue-photo-studio/hdri-1k.hdr",
+      "blue-photo-studio/source.json"
+    ]
+  },
+  {
+    "slug": "dark-ocean-1-cc0",
+    "name": "Ocean Sea (CC0 photo)",
+    "category": "backgrounds",
+    "license": "CC0 1.0 (via Openverse)",
+    "source": "https://stocksnap.io/photo/ocean-sea-87OXNY7BSP",
+    "ai_generated": false,
+    "files": [
+      "dark-ocean-1-cc0/photo.jpg",
+      "dark-ocean-1-cc0/poster.jpg",
+      "dark-ocean-1-cc0/source.json"
+    ]
+  },
+  {
+    "slug": "dark-ocean-2-cc0",
+    "name": "Sea Ocean (CC0 photo)",
+    "category": "backgrounds",
+    "license": "CC0 1.0 (via Openverse)",
+    "source": "https://stocksnap.io/photo/sea-ocean-U4ML8WV1I2",
+    "ai_generated": false,
+    "files": [
+      "dark-ocean-2-cc0/photo.jpg",
+      "dark-ocean-2-cc0/poster.jpg",
+      "dark-ocean-2-cc0/source.json"
+    ]
+  },
+  {
+    "slug": "vault-door",
+    "name": "Neon Vault Door 3D",
+    "category": "backgrounds",
+    "license": "MIT (original 3D model)",
+    "source": "Sculta 3D, 2026-12-15",
+    "ai_generated": false,
+    "files": [
+      "3d/vault-door/model.glb",
+      "3d/vault-door/model.sculta",
+      "3d/vault-door/preview.png",
+      "3d/vault-door/source.json"
+    ]
+  },
+  {
+    "slug": "deposit-box",
+    "name": "Neon Deposit Box 3D",
+    "category": "backgrounds",
+    "license": "MIT (original 3D model)",
+    "source": "Sculta 3D, 2026-12-15",
+    "ai_generated": false,
+    "files": [
+      "3d/deposit-box/model.glb",
+      "3d/deposit-box/model.sculta",
+      "3d/deposit-box/preview.png",
+      "3d/deposit-box/source.json"
+    ]
+  },
+  {
+    "slug": "scorpion",
+    "name": "Neon Scorpion 3D",
+    "category": "backgrounds",
+    "license": "MIT (original 3D model)",
+    "source": "Sculta 3D, 2026-12-15",
+    "ai_generated": false,
+    "files": [
+      "3d/scorpion/model.glb",
+      "3d/scorpion/model.sculta",
+      "3d/scorpion/preview.png",
+      "3d/scorpion/source.json"
+    ]
   }
 ]

@@ -10,7 +10,7 @@ Curated **free** website themes, original design prompts, backgrounds, inspirati
 every entry with a **clear license**, attribution rule, and verification date.
 
 ![License](https://img.shields.io/badge/license-MIT-22d3ee)
-![Entries](https://img.shields.io/badge/entries-64-22d3ee)
+![Entries](https://img.shields.io/badge/entries-79-22d3ee)
 ![Price](https://img.shields.io/badge/price-%240-22d3ee)
 ![CI](https://github.com/scorpioboyznex/free-design-vault/actions/workflows/ci.yml/badge.svg)
 
@@ -34,7 +34,7 @@ This vault is the free counter-move: **$0**, licenses stated up front, no guessi
 |---|---:|---|
 | [themes/](themes/) | 11 | Free website themes & starters, MIT first |
 | [prompts/](prompts/) | 13 | Original clean-room design prompts (more landing) |
-| [backgrounds/](backgrounds/) | 15 | Backgrounds, patterns, illustrations — linked to official sources |
+| [backgrounds/](backgrounds/) | 30 | Backgrounds, patterns, illustrations — linked to official sources |
 | [inspiration/](inspiration/) | 6 | Galleries to study (view-only, no asset reuse) |
 | [tools/](tools/) | 19 | Icons, fonts, optimizers — free design tooling |
 
@@ -62,17 +62,32 @@ recolored to Scorpio Boyz Nex neon blue, renamed `Neon*`, and made drop-in
 Non-MIT sources (React Bits, Animate.css) are catalog links only — never copied.
 
 
-## Ultra assets (new)
+## Ultra assets
 
-Ultra-realistic stills, marked honestly. Test asset #1 is live; the batch
-follows only after the pipeline (still → 5s photo-to-video at lowest
-resolution → local upscale) is proven end to end.
+Ultra-realistic and CC0 assets **inside this repo** — every file with honest
+provenance (`source.json` per asset, index in
+[`assets/ultra/MANIFEST.json`](assets/ultra/MANIFEST.json)). AI-generated
+stills are marked AI; CC0 downloads keep their source link; 3D models are
+original (modeled with the Sculta 3D engine as a tool, output MIT).
+Pipeline for AI stills: Nano Banana 3 → 5s photo-to-video at lowest
+resolution (360p) → local upscale.
 
 | Preview | Asset | License |
 |---|---|---|
-| <img src="assets/ultra/neon-vault-interior/poster.jpg" width="320"> | [Neon Vault Interior](assets/ultra/neon-vault-interior/) — futuristic bank vault, neon blue deposit boxes, 1280×800 | AI-generated original (Nano Banana 3, our prompt), marked AI |
-
-Index: [`assets/ultra/MANIFEST.json`](assets/ultra/MANIFEST.json).
+| <img src="assets/ultra/neon-vault-interior/poster.jpg" width="240"> | [Neon Vault Interior](assets/ultra/neon-vault-interior/) | AI-generated original (marked AI; prompt/composition MIT) |
+| <img src="assets/ultra/blue-metal-plate/poster.jpg" width="240"> | [Blue Metal Plate Texture (CC0)](assets/ultra/blue-metal-plate/) | CC0 1.0 (Poly Haven) |
+| <img src="assets/ultra/brushed-concrete/poster.jpg" width="240"> | [Brushed Concrete Texture (CC0)](assets/ultra/brushed-concrete/) | CC0 1.0 (Poly Haven) |
+| <img src="assets/ultra/marble-01/poster.jpg" width="240"> | [Marble 01 Texture (CC0)](assets/ultra/marble-01/) | CC0 1.0 (Poly Haven) |
+| <img src="assets/ultra/granite-tile/poster.jpg" width="240"> | [Granite Tile Texture (CC0)](assets/ultra/granite-tile/) | CC0 1.0 (Poly Haven) |
+| <img src="assets/ultra/slate-floor/poster.jpg" width="240"> | [Slate Floor Texture (CC0)](assets/ultra/slate-floor/) | CC0 1.0 (Poly Haven) |
+| <img src="assets/ultra/corrugated-iron/poster.jpg" width="240"> | [Corrugated Iron Texture (CC0)](assets/ultra/corrugated-iron/) | CC0 1.0 (Poly Haven) |
+| <img src="assets/ultra/rusty-metal/poster.jpg" width="240"> | [Rusty Metal Texture (CC0)](assets/ultra/rusty-metal/) | CC0 1.0 (Poly Haven) |
+| <img src="assets/ultra/blue-floor-tiles-01/poster.jpg" width="240"> | [Blue Floor Tiles 01 Texture (CC0)](assets/ultra/blue-floor-tiles-01/) | CC0 1.0 (Poly Haven) |
+| <img src="assets/ultra/dark-ocean-1-cc0/poster.jpg" width="240"> | [Ocean Sea (CC0 photo)](assets/ultra/dark-ocean-1-cc0/) | CC0 1.0 (via Openverse) |
+| <img src="assets/ultra/dark-ocean-2-cc0/poster.jpg" width="240"> | [Sea Ocean (CC0 photo)](assets/ultra/dark-ocean-2-cc0/) | CC0 1.0 (via Openverse) |
+| <img src="assets/ultra/3d/vault-door/preview.png" width="240"> | [Neon Vault Door 3D](assets/ultra/3d/vault-door/) | MIT (original 3D model) |
+| <img src="assets/ultra/3d/deposit-box/preview.png" width="240"> | [Neon Deposit Box 3D](assets/ultra/3d/deposit-box/) | MIT (original 3D model) |
+| <img src="assets/ultra/3d/scorpion/preview.png" width="240"> | [Neon Scorpion 3D](assets/ultra/3d/scorpion/) | MIT (original 3D model) |
 
 ## Sister tools
 

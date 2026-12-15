@@ -1,0 +1,6 @@
+door = cyl(1.6, 0.35, segs=64) | mat("dark_steel", color=(0.16,0.22,0.30), metallic=0.9, roughness=0.3)
+ring = torus(1.25, 0.09, segs=64, rings=16) | mat("neon", color=(0.05,0.75,1.0), emissive=(0.05,0.75,1.0), metallic=0.2, roughness=0.2) | move(0,0,0.22)
+hub = cyl(0.32, 0.3, segs=32) | mat("chrome", color=(0.6,0.75,0.9), metallic=1.0, roughness=0.15) | move(0,0,0.3)
+spoke = box(2.3, 0.14, 0.12) | mat("chrome", color=(0.6,0.75,0.9), metallic=1.0, roughness=0.15) | move(0,0,0.3)
+spoke2 = box(0.14, 2.3, 0.12) | mat("chrome", color=(0.6,0.75,0.9), metallic=1.0, roughness=0.15) | move(0,0,0.3)
+bolt = cyl(0.09, 0.18, segs=6) | mat("chrome", color=(0.6,0.75,0.9), metallic=1.0, roughness=0.15) | radial(12, r=1.45) | move(0,0,0.2)

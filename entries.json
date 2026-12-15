@@ -1,653 +1,803 @@
 [
-  {
-    "name": "CyberGrid AI SaaS Starter",
-    "category": "themes",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/themes/cybergrid-saas-starter",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Landing page SaaS bertema Blue Glowing Cyberpunk dengan hero 3D orbital, bento metrics, dan neon pricing.",
-    "source": "original"
-  },
-  {
-    "name": "Kinetix Cafe & Culinary Showcase",
-    "category": "themes",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/themes/kinetix-umkm-cafe",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Landing page F&B / kafe modern dengan menu interaktif, galeri parallax, dan integrasi order WhatsApp.",
-    "source": "original"
-  },
-  {
-    "name": "Obsidian 3D Dev Portfolio",
-    "category": "themes",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/themes/obsidian-3d-portfolio",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Portofolio developer interaktif dengan 3D floating prism, showcase proyek horizontal, dan terminal bio.",
-    "source": "original"
-  },
-  {
-    "name": "Holographic Cyber Orb Hero",
-    "category": "prompts",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/holographic-cyber-hero",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Prompt hero section full-viewport dengan 3D glowing blue orb, HUD corner brackets, dan typography reveal.",
-    "source": "original"
-  },
-  {
-    "name": "Neon Telemetry Bento Pricing",
-    "category": "prompts",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/bento-telemetry-pricing",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Prompt section pricing 3-tier dengan efek spotlight mengikuti kursor, toggle bulanan/tahunan, dan neon border beam.",
-    "source": "original"
-  },
-  {
-    "name": "Scroll-Driven 3D Product Film",
-    "category": "prompts",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/scroll-cinematic-showcase",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Prompt section scroll-pinning sinematik dengan rotasi objek 3D yang tersinkronisasi dengan narasi fitur.",
-    "source": "original"
-  },
-  {
-    "name": "Cyber Blue Perspective Grid",
-    "category": "backgrounds",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/cyber-blue-perspective-grid",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Background grid cyberpunk biru menyala dengan animasi perspektif tak terbatas dan horizon bloom.",
-    "source": "original"
-  },
-  {
-    "name": "Neural Pulse Blue Particles",
-    "category": "backgrounds",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neural-pulse-particles",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Canvas HTML5 interaktif dengan jaringan partikel neon biru yang tersambung dinamis ke kursor.",
-    "source": "original"
-  },
-  {
-    "name": "Electric Cyan Plasma Aurora",
-    "category": "backgrounds",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/plasma-aurora-shader",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Background aurora plasma biru elektrik berlapis dengan noise texture halus dan animasi drift 60fps.",
-    "source": "original"
-  },
-  {
-    "name": "Cyber Glow CTA Button",
-    "category": "tools",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/cyber-glitch-cta-button",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Tombol CTA neon cyan dengan sudut chamfered, efek cahaya hover, dan animasi scan sheen.",
-    "source": "original"
-  },
-  {
-    "name": "Neon HUD Command Palette (⌘K)",
-    "category": "tools",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-hud-command-palette",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Modal pencarian instan ⌘K bergaya cyberpunk glassmorphism dengan keyboard navigation.",
-    "source": "original"
-  },
-  {
-    "name": "Curated Free Design & Prompt Directories",
-    "category": "inspiration",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/inspiration/curated-free-design-sources",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Daftar terverifikasi situs & repo open-source gratis untuk inspirasi UI, animated backgrounds, 3D prompts, dan DESIGN.md.",
-    "source": "original"
-  },
-  {
-    "name": "shadcn/ui",
-    "category": "themes",
-    "url": "https://ui.shadcn.com",
-    "license": "MIT",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Copy-paste React components you own, Tailwind + Radix.",
-    "source": "external"
-  },
-  {
-    "name": "daisyUI",
-    "category": "themes",
-    "url": "https://daisyui.com",
-    "license": "MIT",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Tailwind CSS component library with themes.",
-    "source": "external"
-  },
-  {
-    "name": "Flowbite",
-    "category": "themes",
-    "url": "https://flowbite.com",
-    "license": "MIT (core)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Tailwind components; core open source, Pro is paid — check per component.",
-    "source": "external"
-  },
-  {
-    "name": "AstroPaper",
-    "category": "themes",
-    "url": "https://astro-paper.pages.dev",
-    "license": "MIT",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Minimal accessible Astro blog theme.",
-    "source": "external"
-  },
-  {
-    "name": "Hugo PaperMod",
-    "category": "themes",
-    "url": "https://github.com/adityatelange/hugo-PaperMod",
-    "license": "MIT",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Fast Hugo theme, dark mode, search.",
-    "source": "external"
-  },
-  {
-    "name": "Nextra",
-    "category": "themes",
-    "url": "https://nextra.site",
-    "license": "MIT",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Next.js docs/blog framework theme.",
-    "source": "external"
-  },
-  {
-    "name": "Astro Starlight",
-    "category": "themes",
-    "url": "https://starlight.astro.build",
-    "license": "MIT",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Documentation theme for Astro.",
-    "source": "external"
-  },
-  {
-    "name": "Unsplash",
-    "category": "backgrounds",
-    "url": "https://unsplash.com/license",
-    "license": "Unsplash License",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Free photos incl. commercial use; attribution appreciated, not required.",
-    "source": "external"
-  },
-  {
-    "name": "Pexels",
-    "category": "backgrounds",
-    "url": "https://www.pexels.com/license/",
-    "license": "Pexels License",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Free photos/videos; attribution not required.",
-    "source": "external"
-  },
-  {
-    "name": "Pixabay",
-    "category": "backgrounds",
-    "url": "https://pixabay.com/service/license-summary/",
-    "license": "Pixabay Content License",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Free images/videos; check per-asset restrictions.",
-    "source": "external"
-  },
-  {
-    "name": "Hero Patterns",
-    "category": "backgrounds",
-    "url": "https://heropatterns.com",
-    "license": "CC BY 4.0",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "Repeatable SVG background patterns; attribution required.",
-    "source": "external"
-  },
-  {
-    "name": "unDraw",
-    "category": "backgrounds",
-    "url": "https://undraw.co/license",
-    "license": "unDraw License (free, no attribution)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Open-source illustrations, recolorable.",
-    "source": "external"
-  },
-  {
-    "name": "Open Peeps",
-    "category": "backgrounds",
-    "url": "https://www.openpeeps.com",
-    "license": "CC0",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Hand-drawn people illustration library.",
-    "source": "external"
-  },
-  {
-    "name": "Awwwards",
-    "category": "inspiration",
-    "url": "https://awwwards.com",
-    "license": "Inspiration only — no reuse rights",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "Award-winning site gallery. Look, learn, do not copy assets.",
-    "source": "external"
-  },
-  {
-    "name": "Godly",
-    "category": "inspiration",
-    "url": "https://godly.website",
-    "license": "Inspiration only — no reuse rights",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "Curated web design inspiration.",
-    "source": "external"
-  },
-  {
-    "name": "Land-book",
-    "category": "inspiration",
-    "url": "https://land-book.com",
-    "license": "Inspiration only — no reuse rights",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "Landing page gallery.",
-    "source": "external"
-  },
-  {
-    "name": "SiteInspire",
-    "category": "inspiration",
-    "url": "https://www.siteinspire.com",
-    "license": "Inspiration only — no reuse rights",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "Curated website showcase.",
-    "source": "external"
-  },
-  {
-    "name": "One Page Love",
-    "category": "inspiration",
-    "url": "https://onepagelove.com",
-    "license": "Inspiration only — no reuse rights",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "One-page website gallery.",
-    "source": "external"
-  },
-  {
-    "name": "Lucide",
-    "category": "tools",
-    "url": "https://lucide.dev/license",
-    "license": "ISC",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Clean consistent icon set.",
-    "source": "external"
-  },
-  {
-    "name": "Heroicons",
-    "category": "tools",
-    "url": "https://heroicons.com",
-    "license": "MIT",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "SVG icons by Tailwind team.",
-    "source": "external"
-  },
-  {
-    "name": "Simple Icons",
-    "category": "tools",
-    "url": "https://simpleicons.org",
-    "license": "CC0 (icons); trademarks belong to owners",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Brand icons; respect trademark rules.",
-    "source": "external"
-  },
-  {
-    "name": "Fontsource",
-    "category": "tools",
-    "url": "https://fontsource.org",
-    "license": "OFL / per-font open license",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Self-host open fonts via npm.",
-    "source": "external"
-  },
-  {
-    "name": "Squoosh",
-    "category": "tools",
-    "url": "https://squoosh.app",
-    "license": "Apache-2.0",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "In-browser image compression.",
-    "source": "external"
-  },
-  {
-    "name": "SVGOMG",
-    "category": "tools",
-    "url": "https://jakearchibald.github.io/svgomg/",
-    "license": "MIT",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "SVG optimizer in the browser.",
-    "source": "external"
-  },
-  {
-    "name": "NeonAnimatedGrid",
-    "category": "backgrounds",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neon-animated-grid",
-    "license": "MIT (adapted from Magic UI)",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "Neon-blue edition of Magic UI AnimatedGridPattern, modified and ready to use.",
-    "source": "adapted",
-    "upstream": "https://github.com/magicuidesign/magicui"
-  },
-  {
-    "name": "NeonDotPattern",
-    "category": "backgrounds",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neon-dot-pattern",
-    "license": "MIT (adapted from Magic UI)",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "Neon-blue edition of Magic UI DotPattern, modified and ready to use.",
-    "source": "adapted",
-    "upstream": "https://github.com/magicuidesign/magicui"
-  },
-  {
-    "name": "NeonRetroGrid",
-    "category": "backgrounds",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neon-retro-grid",
-    "license": "MIT (adapted from Magic UI)",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "Neon-blue edition of Magic UI RetroGrid, modified and ready to use.",
-    "source": "adapted",
-    "upstream": "https://github.com/magicuidesign/magicui"
-  },
-  {
-    "name": "NeonMeteors",
-    "category": "backgrounds",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neon-meteors",
-    "license": "MIT (adapted from Magic UI)",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "Neon-blue edition of Magic UI Meteors, modified and ready to use.",
-    "source": "adapted",
-    "upstream": "https://github.com/magicuidesign/magicui"
-  },
-  {
-    "name": "NeonFlickeringGrid",
-    "category": "backgrounds",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neon-flickering-grid",
-    "license": "MIT (adapted from Magic UI)",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "Neon-blue edition of Magic UI FlickeringGrid, modified and ready to use.",
-    "source": "adapted",
-    "upstream": "https://github.com/magicuidesign/magicui"
-  },
-  {
-    "name": "NeonBorderBeam",
-    "category": "tools",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-border-beam",
-    "license": "MIT (adapted from Magic UI)",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "Neon-blue edition of Magic UI BorderBeam, modified and ready to use.",
-    "source": "adapted",
-    "upstream": "https://github.com/magicuidesign/magicui"
-  },
-  {
-    "name": "NeonVaultCard",
-    "category": "tools",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-gradient-card",
-    "license": "MIT (adapted from Magic UI)",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "Neon-blue edition of Magic UI NeonGradientCard, modified and ready to use.",
-    "source": "adapted",
-    "upstream": "https://github.com/magicuidesign/magicui"
-  },
-  {
-    "name": "NeonMarquee",
-    "category": "tools",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-marquee",
-    "license": "MIT (adapted from Magic UI)",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "Neon-blue edition of Magic UI Marquee, modified and ready to use.",
-    "source": "adapted",
-    "upstream": "https://github.com/magicuidesign/magicui"
-  },
-  {
-    "name": "NeonTextShimmer",
-    "category": "tools",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-text-shimmer",
-    "license": "MIT (adapted from Motion Primitives)",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "Neon-blue edition of Motion Primitives TextShimmer, modified and ready to use.",
-    "source": "adapted",
-    "upstream": "https://github.com/ibelick/motion-primitives"
-  },
-  {
-    "name": "NeonBorderTrail",
-    "category": "tools",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-border-trail",
-    "license": "MIT (adapted from Motion Primitives)",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "Neon-blue edition of Motion Primitives BorderTrail, modified and ready to use.",
-    "source": "adapted",
-    "upstream": "https://github.com/ibelick/motion-primitives"
-  },
-  {
-    "name": "NeonGlowEffect",
-    "category": "tools",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-glow-effect",
-    "license": "MIT (adapted from Motion Primitives)",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "Neon-blue edition of Motion Primitives GlowEffect, modified and ready to use.",
-    "source": "adapted",
-    "upstream": "https://github.com/ibelick/motion-primitives"
-  },
-  {
-    "name": "Magic UI",
-    "category": "tools",
-    "url": "https://magicui.design",
-    "license": "MIT",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "Animated React components; several adapted in this vault with attribution.",
-    "source": "external"
-  },
-  {
-    "name": "Motion Primitives",
-    "category": "tools",
-    "url": "https://motion-primitives.com",
-    "license": "MIT",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "Motion components for React; several adapted in this vault with attribution.",
-    "source": "external"
-  },
-  {
-    "name": "HyperUI",
-    "category": "themes",
-    "url": "https://www.hyperui.dev",
-    "license": "MIT",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Free Tailwind CSS components.",
-    "source": "external"
-  },
-  {
-    "name": "Open Props",
-    "category": "tools",
-    "url": "https://open-props.style",
-    "license": "MIT",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "CSS custom properties design tokens.",
-    "source": "external"
-  },
-  {
-    "name": "React Bits",
-    "category": "tools",
-    "url": "https://www.reactbits.dev",
-    "license": "MIT + Commons Clause (catalog only — not copied)",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "Animated components; license restricts resale/redistribution, so linked only.",
-    "source": "external"
-  },
-  {
-    "name": "Animate.css",
-    "category": "tools",
-    "url": "https://animate.style",
-    "license": "Hippocratic License 2.1 (catalog only — not copied)",
-    "attribution_required": true,
-    "verified": "2026-12-15",
-    "description": "CSS animations; non-MIT license, linked only.",
-    "source": "external"
-  },
-  {
-    "name": "Split-Flap Departure Masthead",
-    "category": "prompts",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/split-flap-departure-masthead",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Prompt hero papan keberangkatan kereta split-flap dengan tile huruf berputar, timetable mono, dan aksen amber.",
-    "source": "original"
-  },
-  {
-    "name": "Vernier Drafting Table Hero",
-    "category": "prompts",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/vernier-drafting-table-hero",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Prompt hero meja gambar arsitektur dengan grid hairline, garis dimensi beranimasi, dan rail spesifikasi.",
-    "source": "original"
-  },
-  {
-    "name": "Topographic Isobar Field",
-    "category": "prompts",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/topographic-isobar-field",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Prompt background garis kontur topografi SVG yang melayang parallax dengan panel konten solid.",
-    "source": "original"
-  },
-  {
-    "name": "Phosphor Sonar Polar Grid",
-    "category": "prompts",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/phosphor-sonar-polar-grid",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Prompt background grid polar sonar dengan sweep cyan berputar dan blip marker berlabel koordinat.",
-    "source": "original"
-  },
-  {
-    "name": "Isometric Glass Vault Stack",
-    "category": "prompts",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/isometric-glass-vault-stack",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Prompt showcase 3D CSS murni: tumpukan slab kaca isometrik yang miring mengikuti pointer.",
-    "source": "original"
-  },
-  {
-    "name": "Gyroscopic Brass Astrolabe Stage",
-    "category": "prompts",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/gyroscopic-brass-astrolabe-stage",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Prompt centerpiece 3D cincin astrolabe kuningan berputar multi-sumbu dengan label derajat.",
-    "source": "original"
-  },
-  {
-    "name": "Archival Curtain Index Reveal",
-    "category": "prompts",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/archival-curtain-index-reveal",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Prompt showcase scroll dengan tirai arsip oxblood yang terangkat mengungkap judul proyek per baris.",
-    "source": "original"
-  },
-  {
-    "name": "Horizontal Telemetry Filmstrip",
-    "category": "prompts",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/horizontal-telemetry-filmstrip",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Prompt filmstrip horizontal scroll-driven berisi panel telemetri, sparkline SVG, dan progress hairline.",
-    "source": "original"
-  },
-  {
-    "name": "Kinetic Variable-Weight Manifesto",
-    "category": "prompts",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/kinetic-variable-weight-manifesto",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Prompt manifesto tipografi variable-font dengan gelombang bobot huruf dan satu kata vermilion.",
-    "source": "original"
-  },
-  {
-    "name": "Stencil Redaction Declassifier",
-    "category": "prompts",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/stencil-redaction-declassifier",
-    "license": "MIT (original, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Prompt tipografi editorial dokumen deklasifikasi dengan bar redaksi hitam yang terbuka saat scroll.",
-    "source": "original"
-  },
-  {
-    "name": "Neon Vault Interior (Ultra Asset)",
-    "category": "backgrounds",
-    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/assets/ultra/neon-vault-interior",
-    "license": "AI-generated original, marked AI (prompt/composition MIT, this repo)",
-    "attribution_required": false,
-    "verified": "2026-12-15",
-    "description": "Ultra-realistic futuristic bank vault interior still, neon blue cyan deposit boxes, 1280x800. AI-generated with Nano Banana 3 from our own prompt; provenance in source.json.",
-    "source": "original-ai"
-  }
+ {
+  "name": "CyberGrid AI SaaS Starter",
+  "category": "themes",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/themes/cybergrid-saas-starter",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Landing page SaaS bertema Blue Glowing Cyberpunk dengan hero 3D orbital, bento metrics, dan neon pricing.",
+  "source": "original"
+ },
+ {
+  "name": "Kinetix Cafe & Culinary Showcase",
+  "category": "themes",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/themes/kinetix-umkm-cafe",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Landing page F&B / kafe modern dengan menu interaktif, galeri parallax, dan integrasi order WhatsApp.",
+  "source": "original"
+ },
+ {
+  "name": "Obsidian 3D Dev Portfolio",
+  "category": "themes",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/themes/obsidian-3d-portfolio",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Portofolio developer interaktif dengan 3D floating prism, showcase proyek horizontal, dan terminal bio.",
+  "source": "original"
+ },
+ {
+  "name": "Holographic Cyber Orb Hero",
+  "category": "prompts",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/holographic-cyber-hero",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Prompt hero section full-viewport dengan 3D glowing blue orb, HUD corner brackets, dan typography reveal.",
+  "source": "original"
+ },
+ {
+  "name": "Neon Telemetry Bento Pricing",
+  "category": "prompts",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/bento-telemetry-pricing",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Prompt section pricing 3-tier dengan efek spotlight mengikuti kursor, toggle bulanan/tahunan, dan neon border beam.",
+  "source": "original"
+ },
+ {
+  "name": "Scroll-Driven 3D Product Film",
+  "category": "prompts",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/scroll-cinematic-showcase",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Prompt section scroll-pinning sinematik dengan rotasi objek 3D yang tersinkronisasi dengan narasi fitur.",
+  "source": "original"
+ },
+ {
+  "name": "Cyber Blue Perspective Grid",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/cyber-blue-perspective-grid",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Background grid cyberpunk biru menyala dengan animasi perspektif tak terbatas dan horizon bloom.",
+  "source": "original"
+ },
+ {
+  "name": "Neural Pulse Blue Particles",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neural-pulse-particles",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Canvas HTML5 interaktif dengan jaringan partikel neon biru yang tersambung dinamis ke kursor.",
+  "source": "original"
+ },
+ {
+  "name": "Electric Cyan Plasma Aurora",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/plasma-aurora-shader",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Background aurora plasma biru elektrik berlapis dengan noise texture halus dan animasi drift 60fps.",
+  "source": "original"
+ },
+ {
+  "name": "Cyber Glow CTA Button",
+  "category": "tools",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/cyber-glitch-cta-button",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Tombol CTA neon cyan dengan sudut chamfered, efek cahaya hover, dan animasi scan sheen.",
+  "source": "original"
+ },
+ {
+  "name": "Neon HUD Command Palette (\u2318K)",
+  "category": "tools",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-hud-command-palette",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Modal pencarian instan \u2318K bergaya cyberpunk glassmorphism dengan keyboard navigation.",
+  "source": "original"
+ },
+ {
+  "name": "Curated Free Design & Prompt Directories",
+  "category": "inspiration",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/inspiration/curated-free-design-sources",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Daftar terverifikasi situs & repo open-source gratis untuk inspirasi UI, animated backgrounds, 3D prompts, dan DESIGN.md.",
+  "source": "original"
+ },
+ {
+  "name": "shadcn/ui",
+  "category": "themes",
+  "url": "https://ui.shadcn.com",
+  "license": "MIT",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Copy-paste React components you own, Tailwind + Radix.",
+  "source": "external"
+ },
+ {
+  "name": "daisyUI",
+  "category": "themes",
+  "url": "https://daisyui.com",
+  "license": "MIT",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Tailwind CSS component library with themes.",
+  "source": "external"
+ },
+ {
+  "name": "Flowbite",
+  "category": "themes",
+  "url": "https://flowbite.com",
+  "license": "MIT (core)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Tailwind components; core open source, Pro is paid \u2014 check per component.",
+  "source": "external"
+ },
+ {
+  "name": "AstroPaper",
+  "category": "themes",
+  "url": "https://astro-paper.pages.dev",
+  "license": "MIT",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Minimal accessible Astro blog theme.",
+  "source": "external"
+ },
+ {
+  "name": "Hugo PaperMod",
+  "category": "themes",
+  "url": "https://github.com/adityatelange/hugo-PaperMod",
+  "license": "MIT",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Fast Hugo theme, dark mode, search.",
+  "source": "external"
+ },
+ {
+  "name": "Nextra",
+  "category": "themes",
+  "url": "https://nextra.site",
+  "license": "MIT",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Next.js docs/blog framework theme.",
+  "source": "external"
+ },
+ {
+  "name": "Astro Starlight",
+  "category": "themes",
+  "url": "https://starlight.astro.build",
+  "license": "MIT",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Documentation theme for Astro.",
+  "source": "external"
+ },
+ {
+  "name": "Unsplash",
+  "category": "backgrounds",
+  "url": "https://unsplash.com/license",
+  "license": "Unsplash License",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Free photos incl. commercial use; attribution appreciated, not required.",
+  "source": "external"
+ },
+ {
+  "name": "Pexels",
+  "category": "backgrounds",
+  "url": "https://www.pexels.com/license/",
+  "license": "Pexels License",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Free photos/videos; attribution not required.",
+  "source": "external"
+ },
+ {
+  "name": "Pixabay",
+  "category": "backgrounds",
+  "url": "https://pixabay.com/service/license-summary/",
+  "license": "Pixabay Content License",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Free images/videos; check per-asset restrictions.",
+  "source": "external"
+ },
+ {
+  "name": "Hero Patterns",
+  "category": "backgrounds",
+  "url": "https://heropatterns.com",
+  "license": "CC BY 4.0",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "Repeatable SVG background patterns; attribution required.",
+  "source": "external"
+ },
+ {
+  "name": "unDraw",
+  "category": "backgrounds",
+  "url": "https://undraw.co/license",
+  "license": "unDraw License (free, no attribution)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Open-source illustrations, recolorable.",
+  "source": "external"
+ },
+ {
+  "name": "Open Peeps",
+  "category": "backgrounds",
+  "url": "https://www.openpeeps.com",
+  "license": "CC0",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Hand-drawn people illustration library.",
+  "source": "external"
+ },
+ {
+  "name": "Awwwards",
+  "category": "inspiration",
+  "url": "https://awwwards.com",
+  "license": "Inspiration only \u2014 no reuse rights",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "Award-winning site gallery. Look, learn, do not copy assets.",
+  "source": "external"
+ },
+ {
+  "name": "Godly",
+  "category": "inspiration",
+  "url": "https://godly.website",
+  "license": "Inspiration only \u2014 no reuse rights",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "Curated web design inspiration.",
+  "source": "external"
+ },
+ {
+  "name": "Land-book",
+  "category": "inspiration",
+  "url": "https://land-book.com",
+  "license": "Inspiration only \u2014 no reuse rights",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "Landing page gallery.",
+  "source": "external"
+ },
+ {
+  "name": "SiteInspire",
+  "category": "inspiration",
+  "url": "https://www.siteinspire.com",
+  "license": "Inspiration only \u2014 no reuse rights",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "Curated website showcase.",
+  "source": "external"
+ },
+ {
+  "name": "One Page Love",
+  "category": "inspiration",
+  "url": "https://onepagelove.com",
+  "license": "Inspiration only \u2014 no reuse rights",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "One-page website gallery.",
+  "source": "external"
+ },
+ {
+  "name": "Lucide",
+  "category": "tools",
+  "url": "https://lucide.dev/license",
+  "license": "ISC",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Clean consistent icon set.",
+  "source": "external"
+ },
+ {
+  "name": "Heroicons",
+  "category": "tools",
+  "url": "https://heroicons.com",
+  "license": "MIT",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "SVG icons by Tailwind team.",
+  "source": "external"
+ },
+ {
+  "name": "Simple Icons",
+  "category": "tools",
+  "url": "https://simpleicons.org",
+  "license": "CC0 (icons); trademarks belong to owners",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Brand icons; respect trademark rules.",
+  "source": "external"
+ },
+ {
+  "name": "Fontsource",
+  "category": "tools",
+  "url": "https://fontsource.org",
+  "license": "OFL / per-font open license",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Self-host open fonts via npm.",
+  "source": "external"
+ },
+ {
+  "name": "Squoosh",
+  "category": "tools",
+  "url": "https://squoosh.app",
+  "license": "Apache-2.0",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "In-browser image compression.",
+  "source": "external"
+ },
+ {
+  "name": "SVGOMG",
+  "category": "tools",
+  "url": "https://jakearchibald.github.io/svgomg/",
+  "license": "MIT",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "SVG optimizer in the browser.",
+  "source": "external"
+ },
+ {
+  "name": "NeonAnimatedGrid",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neon-animated-grid",
+  "license": "MIT (adapted from Magic UI)",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "Neon-blue edition of Magic UI AnimatedGridPattern, modified and ready to use.",
+  "source": "adapted",
+  "upstream": "https://github.com/magicuidesign/magicui"
+ },
+ {
+  "name": "NeonDotPattern",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neon-dot-pattern",
+  "license": "MIT (adapted from Magic UI)",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "Neon-blue edition of Magic UI DotPattern, modified and ready to use.",
+  "source": "adapted",
+  "upstream": "https://github.com/magicuidesign/magicui"
+ },
+ {
+  "name": "NeonRetroGrid",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neon-retro-grid",
+  "license": "MIT (adapted from Magic UI)",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "Neon-blue edition of Magic UI RetroGrid, modified and ready to use.",
+  "source": "adapted",
+  "upstream": "https://github.com/magicuidesign/magicui"
+ },
+ {
+  "name": "NeonMeteors",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neon-meteors",
+  "license": "MIT (adapted from Magic UI)",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "Neon-blue edition of Magic UI Meteors, modified and ready to use.",
+  "source": "adapted",
+  "upstream": "https://github.com/magicuidesign/magicui"
+ },
+ {
+  "name": "NeonFlickeringGrid",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neon-flickering-grid",
+  "license": "MIT (adapted from Magic UI)",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "Neon-blue edition of Magic UI FlickeringGrid, modified and ready to use.",
+  "source": "adapted",
+  "upstream": "https://github.com/magicuidesign/magicui"
+ },
+ {
+  "name": "NeonBorderBeam",
+  "category": "tools",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-border-beam",
+  "license": "MIT (adapted from Magic UI)",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "Neon-blue edition of Magic UI BorderBeam, modified and ready to use.",
+  "source": "adapted",
+  "upstream": "https://github.com/magicuidesign/magicui"
+ },
+ {
+  "name": "NeonVaultCard",
+  "category": "tools",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-gradient-card",
+  "license": "MIT (adapted from Magic UI)",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "Neon-blue edition of Magic UI NeonGradientCard, modified and ready to use.",
+  "source": "adapted",
+  "upstream": "https://github.com/magicuidesign/magicui"
+ },
+ {
+  "name": "NeonMarquee",
+  "category": "tools",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-marquee",
+  "license": "MIT (adapted from Magic UI)",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "Neon-blue edition of Magic UI Marquee, modified and ready to use.",
+  "source": "adapted",
+  "upstream": "https://github.com/magicuidesign/magicui"
+ },
+ {
+  "name": "NeonTextShimmer",
+  "category": "tools",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-text-shimmer",
+  "license": "MIT (adapted from Motion Primitives)",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "Neon-blue edition of Motion Primitives TextShimmer, modified and ready to use.",
+  "source": "adapted",
+  "upstream": "https://github.com/ibelick/motion-primitives"
+ },
+ {
+  "name": "NeonBorderTrail",
+  "category": "tools",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-border-trail",
+  "license": "MIT (adapted from Motion Primitives)",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "Neon-blue edition of Motion Primitives BorderTrail, modified and ready to use.",
+  "source": "adapted",
+  "upstream": "https://github.com/ibelick/motion-primitives"
+ },
+ {
+  "name": "NeonGlowEffect",
+  "category": "tools",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-glow-effect",
+  "license": "MIT (adapted from Motion Primitives)",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "Neon-blue edition of Motion Primitives GlowEffect, modified and ready to use.",
+  "source": "adapted",
+  "upstream": "https://github.com/ibelick/motion-primitives"
+ },
+ {
+  "name": "Magic UI",
+  "category": "tools",
+  "url": "https://magicui.design",
+  "license": "MIT",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "Animated React components; several adapted in this vault with attribution.",
+  "source": "external"
+ },
+ {
+  "name": "Motion Primitives",
+  "category": "tools",
+  "url": "https://motion-primitives.com",
+  "license": "MIT",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "Motion components for React; several adapted in this vault with attribution.",
+  "source": "external"
+ },
+ {
+  "name": "HyperUI",
+  "category": "themes",
+  "url": "https://www.hyperui.dev",
+  "license": "MIT",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Free Tailwind CSS components.",
+  "source": "external"
+ },
+ {
+  "name": "Open Props",
+  "category": "tools",
+  "url": "https://open-props.style",
+  "license": "MIT",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "CSS custom properties design tokens.",
+  "source": "external"
+ },
+ {
+  "name": "React Bits",
+  "category": "tools",
+  "url": "https://www.reactbits.dev",
+  "license": "MIT + Commons Clause (catalog only \u2014 not copied)",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "Animated components; license restricts resale/redistribution, so linked only.",
+  "source": "external"
+ },
+ {
+  "name": "Animate.css",
+  "category": "tools",
+  "url": "https://animate.style",
+  "license": "Hippocratic License 2.1 (catalog only \u2014 not copied)",
+  "attribution_required": true,
+  "verified": "2026-12-15",
+  "description": "CSS animations; non-MIT license, linked only.",
+  "source": "external"
+ },
+ {
+  "name": "Split-Flap Departure Masthead",
+  "category": "prompts",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/split-flap-departure-masthead",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Prompt hero papan keberangkatan kereta split-flap dengan tile huruf berputar, timetable mono, dan aksen amber.",
+  "source": "original"
+ },
+ {
+  "name": "Vernier Drafting Table Hero",
+  "category": "prompts",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/vernier-drafting-table-hero",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Prompt hero meja gambar arsitektur dengan grid hairline, garis dimensi beranimasi, dan rail spesifikasi.",
+  "source": "original"
+ },
+ {
+  "name": "Topographic Isobar Field",
+  "category": "prompts",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/topographic-isobar-field",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Prompt background garis kontur topografi SVG yang melayang parallax dengan panel konten solid.",
+  "source": "original"
+ },
+ {
+  "name": "Phosphor Sonar Polar Grid",
+  "category": "prompts",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/phosphor-sonar-polar-grid",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Prompt background grid polar sonar dengan sweep cyan berputar dan blip marker berlabel koordinat.",
+  "source": "original"
+ },
+ {
+  "name": "Isometric Glass Vault Stack",
+  "category": "prompts",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/isometric-glass-vault-stack",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Prompt showcase 3D CSS murni: tumpukan slab kaca isometrik yang miring mengikuti pointer.",
+  "source": "original"
+ },
+ {
+  "name": "Gyroscopic Brass Astrolabe Stage",
+  "category": "prompts",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/gyroscopic-brass-astrolabe-stage",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Prompt centerpiece 3D cincin astrolabe kuningan berputar multi-sumbu dengan label derajat.",
+  "source": "original"
+ },
+ {
+  "name": "Archival Curtain Index Reveal",
+  "category": "prompts",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/archival-curtain-index-reveal",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Prompt showcase scroll dengan tirai arsip oxblood yang terangkat mengungkap judul proyek per baris.",
+  "source": "original"
+ },
+ {
+  "name": "Horizontal Telemetry Filmstrip",
+  "category": "prompts",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/horizontal-telemetry-filmstrip",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Prompt filmstrip horizontal scroll-driven berisi panel telemetri, sparkline SVG, dan progress hairline.",
+  "source": "original"
+ },
+ {
+  "name": "Kinetic Variable-Weight Manifesto",
+  "category": "prompts",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/kinetic-variable-weight-manifesto",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Prompt manifesto tipografi variable-font dengan gelombang bobot huruf dan satu kata vermilion.",
+  "source": "original"
+ },
+ {
+  "name": "Stencil Redaction Declassifier",
+  "category": "prompts",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/stencil-redaction-declassifier",
+  "license": "MIT (original, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Prompt tipografi editorial dokumen deklasifikasi dengan bar redaksi hitam yang terbuka saat scroll.",
+  "source": "original"
+ },
+ {
+  "name": "Neon Vault Interior (Ultra Asset)",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/assets/ultra/neon-vault-interior",
+  "license": "AI-generated original, marked AI (prompt/composition MIT, this repo)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Ultra-realistic futuristic bank vault interior still, neon blue cyan deposit boxes, 1280x800. AI-generated with Nano Banana 3 from our own prompt; provenance in source.json.",
+  "source": "original-ai"
+ },
+ {
+  "name": "Blue Metal Plate Texture (CC0) (Ultra Asset)",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/assets/ultra/blue-metal-plate",
+  "license": "CC0 1.0 (Poly Haven)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Ultra asset in this repo: Blue Metal Plate Texture (CC0). Provenance in source.json.",
+  "source": "https://polyhaven.com/a/blue_metal_plate"
+ },
+ {
+  "name": "Brushed Concrete Texture (CC0) (Ultra Asset)",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/assets/ultra/brushed-concrete",
+  "license": "CC0 1.0 (Poly Haven)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Ultra asset in this repo: Brushed Concrete Texture (CC0). Provenance in source.json.",
+  "source": "https://polyhaven.com/a/brushed_concrete"
+ },
+ {
+  "name": "Marble 01 Texture (CC0) (Ultra Asset)",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/assets/ultra/marble-01",
+  "license": "CC0 1.0 (Poly Haven)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Ultra asset in this repo: Marble 01 Texture (CC0). Provenance in source.json.",
+  "source": "https://polyhaven.com/a/marble_01"
+ },
+ {
+  "name": "Granite Tile Texture (CC0) (Ultra Asset)",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/assets/ultra/granite-tile",
+  "license": "CC0 1.0 (Poly Haven)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Ultra asset in this repo: Granite Tile Texture (CC0). Provenance in source.json.",
+  "source": "https://polyhaven.com/a/granite_tile"
+ },
+ {
+  "name": "Slate Floor Texture (CC0) (Ultra Asset)",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/assets/ultra/slate-floor",
+  "license": "CC0 1.0 (Poly Haven)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Ultra asset in this repo: Slate Floor Texture (CC0). Provenance in source.json.",
+  "source": "https://polyhaven.com/a/slate_floor"
+ },
+ {
+  "name": "Corrugated Iron Texture (CC0) (Ultra Asset)",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/assets/ultra/corrugated-iron",
+  "license": "CC0 1.0 (Poly Haven)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Ultra asset in this repo: Corrugated Iron Texture (CC0). Provenance in source.json.",
+  "source": "https://polyhaven.com/a/corrugated_iron"
+ },
+ {
+  "name": "Rusty Metal Texture (CC0) (Ultra Asset)",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/assets/ultra/rusty-metal",
+  "license": "CC0 1.0 (Poly Haven)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Ultra asset in this repo: Rusty Metal Texture (CC0). Provenance in source.json.",
+  "source": "https://polyhaven.com/a/rusty_metal"
+ },
+ {
+  "name": "Blue Floor Tiles 01 Texture (CC0) (Ultra Asset)",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/assets/ultra/blue-floor-tiles-01",
+  "license": "CC0 1.0 (Poly Haven)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Ultra asset in this repo: Blue Floor Tiles 01 Texture (CC0). Provenance in source.json.",
+  "source": "https://polyhaven.com/a/blue_floor_tiles_01"
+ },
+ {
+  "name": "Cobblestone Street Night HDRI (CC0) (Ultra Asset)",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/assets/ultra/cobblestone-street-night",
+  "license": "CC0 1.0 (Poly Haven)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Ultra asset in this repo: Cobblestone Street Night HDRI (CC0). Provenance in source.json.",
+  "source": "https://polyhaven.com/a/cobblestone_street_night"
+ },
+ {
+  "name": "Blue Photo Studio HDRI (CC0) (Ultra Asset)",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/assets/ultra/blue-photo-studio",
+  "license": "CC0 1.0 (Poly Haven)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Ultra asset in this repo: Blue Photo Studio HDRI (CC0). Provenance in source.json.",
+  "source": "https://polyhaven.com/a/blue_photo_studio"
+ },
+ {
+  "name": "Ocean Sea (CC0 photo) (Ultra Asset)",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/assets/ultra/dark-ocean-1-cc0",
+  "license": "CC0 1.0 (via Openverse)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Ultra asset in this repo: Ocean Sea (CC0 photo). Provenance in source.json.",
+  "source": "https://stocksnap.io/photo/ocean-sea-87OXNY7BSP"
+ },
+ {
+  "name": "Sea Ocean (CC0 photo) (Ultra Asset)",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/assets/ultra/dark-ocean-2-cc0",
+  "license": "CC0 1.0 (via Openverse)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Ultra asset in this repo: Sea Ocean (CC0 photo). Provenance in source.json.",
+  "source": "https://stocksnap.io/photo/sea-ocean-U4ML8WV1I2"
+ },
+ {
+  "name": "Neon Vault Door 3D (Ultra Asset)",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/assets/ultra/3d/vault-door",
+  "license": "MIT (original 3D model)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Ultra asset in this repo: Neon Vault Door 3D. Provenance in source.json.",
+  "source": "Sculta 3D, 2026-12-15"
+ },
+ {
+  "name": "Neon Deposit Box 3D (Ultra Asset)",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/assets/ultra/3d/deposit-box",
+  "license": "MIT (original 3D model)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Ultra asset in this repo: Neon Deposit Box 3D. Provenance in source.json.",
+  "source": "Sculta 3D, 2026-12-15"
+ },
+ {
+  "name": "Neon Scorpion 3D (Ultra Asset)",
+  "category": "backgrounds",
+  "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/assets/ultra/3d/scorpion",
+  "license": "MIT (original 3D model)",
+  "attribution_required": false,
+  "verified": "2026-12-15",
+  "description": "Ultra asset in this repo: Neon Scorpion 3D. Provenance in source.json.",
+  "source": "Sculta 3D, 2026-12-15"
+ }
 ]
