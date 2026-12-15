@@ -6,6 +6,13 @@
     "license": "AI-generated original (marked AI; prompt/composition MIT)",
     "source": "Nano Banana 3 via Gemini Images, 2026-12-15",
     "ai_generated": true,
-    "files": ["neon-vault-interior/still.jpg", "neon-vault-interior/poster.jpg", "neon-vault-interior/source.json"]
+    "files": [
+      "neon-vault-interior/still.jpg",
+      "neon-vault-interior/poster.jpg",
+      "neon-vault-interior/source.json",
+      "neon-vault-interior/preview-360p.mp4",
+      "neon-vault-interior/preview-upscaled.mp4"
+    ],
+    "video": "Omni 1.2 Flash photo-to-video 360p 5s (5 Flow credits, 2026-12-15), upscaled locally to 1280x720 ffmpeg lanczos+unsharp"
   }
 ]
