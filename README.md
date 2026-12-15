@@ -14,13 +14,20 @@ every entry with a **clear license**, attribution rule, and verification date.
 ![Price](https://img.shields.io/badge/price-%240-22d3ee)
 ![CI](https://github.com/scorpioboyznex/free-design-vault/actions/workflows/ci.yml/badge.svg)
 
-**Live showcase with video previews:** https://free-design-vault-site.vercel.app
+**Live showcase — all 90 deposits, copy-prompt 1-click, direct downloads:** https://free-design-vault-site.vercel.app
 
 ```bash
 git clone https://github.com/scorpioboyznex/free-design-vault.git
 ```
 
 </div>
+
+## Website features
+
+- **All 90 deposits** browsable with category filter + search (keyboard `/`)
+- **Copy prompt in one click** on every prompt deposit; clone snippet on the rest
+- **Direct asset downloads** (ultra stills/videos, 3D GLB, components) from the detail modal
+- Ultra-realistic video previews, license + source on every card, $0, no account
 
 ## Why this exists
 
@@ -34,7 +41,7 @@ This vault is the free counter-move: **$0**, licenses stated up front, no guessi
 |---|---:|---|
 | [themes/](themes/) | 11 | Free website themes & starters, MIT first |
 | [prompts/](prompts/) | 13 | Original clean-room design prompts (more landing) |
-| [backgrounds/](backgrounds/) | 30 | Backgrounds, patterns, illustrations — linked to official sources |
+| [backgrounds/](backgrounds/) | 41 | Backgrounds, patterns, illustrations — linked to official sources |
 | [inspiration/](inspiration/) | 6 | Galleries to study (view-only, no asset reuse) |
 | [tools/](tools/) | 19 | Icons, fonts, optimizers — free design tooling |
 
