@@ -9,6 +9,7 @@
   "ai_generated": true,
   "ai_modified": false,
   "downloaded": "2026-12-15",
-  "notes": "Ultra pipeline batch 2026-12-15 (0 Flow credits). Still compressed to 1280x800, metadata stripped. Photo-to-video preview (Omni 360p, 5s) in progress; will be upscaled locally with ffmpeg.",
-  "prompt_summary": "Cafe exterior at night in the rain with neon blue glow and wet reflective street. (exact prompt wording not recorded)"
+  "notes": "Ultra pipeline batch 2026-12-15 (0 Flow credits). Still compressed to 1280x800, metadata stripped. Photo-to-video preview done: Omni 360p 5s, upscaled locally.",
+  "prompt_summary": "Cafe exterior at night in the rain with neon blue glow and wet reflective street. (exact prompt wording not recorded)",
+  "video": "Omni 1.2 Flash photo-to-video 360p 5s (5 Flow credits, 2026-12-15), upscaled locally to 1280x720 ffmpeg lanczos+unsharp (preview-upscaled.mp4); original 360p kept as preview-360p.mp4"
 }

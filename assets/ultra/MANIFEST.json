@@ -237,8 +237,11 @@
     "files": [
       "neon-city-rain/still.jpg",
       "neon-city-rain/poster.jpg",
-      "neon-city-rain/source.json"
-    ]
+      "neon-city-rain/source.json",
+      "neon-city-rain/preview-360p.mp4",
+      "neon-city-rain/preview-upscaled.mp4"
+    ],
+    "video": "Omni 1.2 Flash photo-to-video 360p 5s (5 Flow credits, 2026-12-15), upscaled locally to 1280x720 ffmpeg lanczos+unsharp"
   },
   {
     "slug": "brushed-steel-macro",
@@ -250,8 +253,11 @@
     "files": [
       "brushed-steel-macro/still.jpg",
       "brushed-steel-macro/poster.jpg",
-      "brushed-steel-macro/source.json"
-    ]
+      "brushed-steel-macro/source.json",
+      "brushed-steel-macro/preview-360p.mp4",
+      "brushed-steel-macro/preview-upscaled.mp4"
+    ],
+    "video": "Omni 1.2 Flash photo-to-video 360p 5s (5 Flow credits, 2026-12-15), upscaled locally to 1280x720 ffmpeg lanczos+unsharp"
   },
   {
     "slug": "glass-data-vault",
@@ -263,8 +269,11 @@
     "files": [
       "glass-data-vault/still.jpg",
       "glass-data-vault/poster.jpg",
-      "glass-data-vault/source.json"
-    ]
+      "glass-data-vault/source.json",
+      "glass-data-vault/preview-360p.mp4",
+      "glass-data-vault/preview-upscaled.mp4"
+    ],
+    "video": "Omni 1.2 Flash photo-to-video 360p 5s (5 Flow credits, 2026-12-15), upscaled locally to 1280x720 ffmpeg lanczos+unsharp"
   },
   {
     "slug": "perfume-bottle-neon",
@@ -276,8 +285,11 @@
     "files": [
       "perfume-bottle-neon/still.jpg",
       "perfume-bottle-neon/poster.jpg",
-      "perfume-bottle-neon/source.json"
-    ]
+      "perfume-bottle-neon/source.json",
+      "perfume-bottle-neon/preview-360p.mp4",
+      "perfume-bottle-neon/preview-upscaled.mp4"
+    ],
+    "video": "Omni 1.2 Flash photo-to-video 360p 5s (5 Flow credits, 2026-12-15), upscaled locally to 1280x720 ffmpeg lanczos+unsharp"
   },
   {
     "slug": "observatory-night",
@@ -289,8 +301,11 @@
     "files": [
       "observatory-night/still.jpg",
       "observatory-night/poster.jpg",
-      "observatory-night/source.json"
-    ]
+      "observatory-night/source.json",
+      "observatory-night/preview-360p.mp4",
+      "observatory-night/preview-upscaled.mp4"
+    ],
+    "video": "Omni 1.2 Flash photo-to-video 360p 5s (5 Flow credits, 2026-12-15), upscaled locally to 1280x720 ffmpeg lanczos+unsharp"
   },
   {
     "slug": "chrome-scorpion",
@@ -302,8 +317,11 @@
     "files": [
       "chrome-scorpion/still.jpg",
       "chrome-scorpion/poster.jpg",
-      "chrome-scorpion/source.json"
-    ]
+      "chrome-scorpion/source.json",
+      "chrome-scorpion/preview-360p.mp4",
+      "chrome-scorpion/preview-upscaled.mp4"
+    ],
+    "video": "Omni 1.2 Flash photo-to-video 360p 5s (5 Flow credits, 2026-12-15), upscaled locally to 1280x720 ffmpeg lanczos+unsharp"
   },
   {
     "slug": "neon-cafe-rain",
@@ -315,8 +333,11 @@
     "files": [
       "neon-cafe-rain/still.jpg",
       "neon-cafe-rain/poster.jpg",
-      "neon-cafe-rain/source.json"
-    ]
+      "neon-cafe-rain/source.json",
+      "neon-cafe-rain/preview-360p.mp4",
+      "neon-cafe-rain/preview-upscaled.mp4"
+    ],
+    "video": "Omni 1.2 Flash photo-to-video 360p 5s (5 Flow credits, 2026-12-15), upscaled locally to 1280x720 ffmpeg lanczos+unsharp"
   },
   {
     "slug": "neon-bridge-night",
@@ -328,8 +349,11 @@
     "files": [
       "neon-bridge-night/still.jpg",
       "neon-bridge-night/poster.jpg",
-      "neon-bridge-night/source.json"
-    ]
+      "neon-bridge-night/source.json",
+      "neon-bridge-night/preview-360p.mp4",
+      "neon-bridge-night/preview-upscaled.mp4"
+    ],
+    "video": "Omni 1.2 Flash photo-to-video 360p 5s (5 Flow credits, 2026-12-15), upscaled locally to 1280x720 ffmpeg lanczos+unsharp"
   },
   {
     "slug": "electric-motorcycle-neon",
@@ -341,8 +365,11 @@
     "files": [
       "electric-motorcycle-neon/still.jpg",
       "electric-motorcycle-neon/poster.jpg",
-      "electric-motorcycle-neon/source.json"
-    ]
+      "electric-motorcycle-neon/source.json",
+      "electric-motorcycle-neon/preview-360p.mp4",
+      "electric-motorcycle-neon/preview-upscaled.mp4"
+    ],
+    "video": "Omni 1.2 Flash photo-to-video 360p 5s (5 Flow credits, 2026-12-15), upscaled locally to 1280x720 ffmpeg lanczos+unsharp"
   },
   {
     "slug": "villa-pool-dusk",
@@ -354,8 +381,11 @@
     "files": [
       "villa-pool-dusk/still.jpg",
       "villa-pool-dusk/poster.jpg",
-      "villa-pool-dusk/source.json"
-    ]
+      "villa-pool-dusk/source.json",
+      "villa-pool-dusk/preview-360p.mp4",
+      "villa-pool-dusk/preview-upscaled.mp4"
+    ],
+    "video": "Omni 1.2 Flash photo-to-video 360p 5s (5 Flow credits, 2026-12-15), upscaled locally to 1280x720 ffmpeg lanczos+unsharp"
   },
   {
     "slug": "control-room-neon",
@@ -367,7 +397,10 @@
     "files": [
       "control-room-neon/still.jpg",
       "control-room-neon/poster.jpg",
-      "control-room-neon/source.json"
-    ]
+      "control-room-neon/source.json",
+      "control-room-neon/preview-360p.mp4",
+      "control-room-neon/preview-upscaled.mp4"
+    ],
+    "video": "Omni 1.2 Flash photo-to-video 360p 5s (5 Flow credits, 2026-12-15), upscaled locally to 1280x720 ffmpeg lanczos+unsharp"
   }
 ]
