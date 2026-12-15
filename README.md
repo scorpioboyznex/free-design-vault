@@ -1,0 +1,65 @@
+<div align="center">
+
+<img src="assets/banner.svg" alt="free-design-vault — Scorpio Boyz Nex" width="100%">
+
+# free-design-vault
+
+**Stop paying $399 for design prompts.**
+
+Curated **free** website themes, original design prompts, backgrounds, inspiration and tools —
+every entry with a **clear license**, attribution rule, and verification date.
+
+![License](https://img.shields.io/badge/license-MIT-22d3ee)
+![Entries](https://img.shields.io/badge/entries-36-22d3ee)
+![Price](https://img.shields.io/badge/price-%240-22d3ee)
+![CI](https://github.com/scorpioboyznex/free-design-vault/actions/workflows/ci.yml/badge.svg)
+
+```bash
+git clone https://github.com/scorpioboyznex/free-design-vault.git
+```
+
+</div>
+
+## Why this exists
+
+Design prompt libraries went paywall: MotionSites lifetime **$399** (only 3 prompts free),
+Jiro **$209**, VividSites **$99** — prices noted 15 Dec 2026, check their sites for current pricing.
+This vault is the free counter-move: **$0**, licenses stated up front, no guessing.
+
+## What's inside
+
+| Category | Entries | What you get |
+|---|---:|---|
+| [themes/](themes/) | 10 | Free website themes & starters, MIT first |
+| [prompts/](prompts/) | 3 | Original clean-room design prompts (more landing) |
+| [backgrounds/](backgrounds/) | 9 | Backgrounds, patterns, illustrations — linked to official sources |
+| [inspiration/](inspiration/) | 6 | Galleries to study (view-only, no asset reuse) |
+| [tools/](tools/) | 8 | Icons, fonts, optimizers — free design tooling |
+
+Machine-readable index: [`entries.json`](entries.json). Every entry carries name, official
+source link, license, attribution rule, and verification date.
+
+## Curation rules (hard)
+
+1. **License unclear = not included.** No exceptions.
+2. **Prompts are original, clean-room.** Nothing copied from MotionSites, Jiro, VividSites,
+   or any paywall.
+3. **External assets are linked, never rehosted.** Their own licenses apply.
+4. **No invented numbers.** Claims carry a source and a date.
+5. Inspiration galleries are **look-and-learn only** — no reuse rights to their assets.
+
+## Sister tools
+
+- [MetaClean](https://github.com/scorpioboyznex/metaclean) — free metadata remover for photos & videos, 100% in your browser.
+- [freellmwatch](https://github.com/scorpioboyznex/freellmwatch) — check every free LLM provider's quota, locally.
+
+## Contributing
+
+Found a free resource with a clear license? Open a PR adding it to `entries.json`
+(name, official URL, license, attribution, verification date) and the category table.
+CI validates structure and checks every link.
+
+## License
+
+MIT © 2026 Scorpio Boyz Nex — *Silent. Loyal. Next.*
+Original prompts and code in this repo are MIT. External entries keep their own licenses.

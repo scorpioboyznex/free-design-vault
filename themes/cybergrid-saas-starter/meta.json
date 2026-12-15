@@ -1,0 +1,38 @@
+{
+  "id": "cybergrid-saas-starter",
+  "title": "CyberGrid AI SaaS Starter",
+  "description": "Landing page SaaS bertema Blue Glowing Cyberpunk dengan hero 3D orbital, bento metrics, dan neon pricing.",
+  "category": "themes",
+  "subcategory": "saas-landing",
+  "industry": [
+    "SaaS",
+    "AI Products",
+    "Developer Tools"
+  ],
+  "tone": "cyberpunk",
+  "price": "free",
+  "license": "MIT",
+  "stack": [
+    "Next.js",
+    "Tailwind CSS",
+    "Three.js",
+    "Framer Motion"
+  ],
+  "compatible_with": [
+    "Cursor",
+    "Claude Code",
+    "Lovable",
+    "Bolt",
+    "v0",
+    "Gemini"
+  ],
+  "deliverables": {
+    "has_prompt": true,
+    "has_design_md": true,
+    "has_source_code": false,
+    "has_live_preview": false
+  },
+  "links": {},
+  "added_at": "2026-12-15",
+  "verified": "2026-12-15"
+}

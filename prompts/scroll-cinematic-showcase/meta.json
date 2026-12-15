@@ -1,0 +1,38 @@
+{
+  "id": "scroll-cinematic-showcase",
+  "title": "Scroll-Driven 3D Product Film",
+  "description": "Prompt section scroll-pinning sinematik dengan rotasi objek 3D yang tersinkronisasi dengan narasi fitur.",
+  "category": "prompts",
+  "subcategory": "scroll-section",
+  "industry": [
+    "Hardware & Electronics",
+    "Automotive",
+    "E-commerce"
+  ],
+  "tone": "3d",
+  "price": "free",
+  "license": "MIT",
+  "stack": [
+    "Next.js",
+    "Three.js",
+    "GSAP ScrollTrigger",
+    "Tailwind CSS"
+  ],
+  "compatible_with": [
+    "Cursor",
+    "Claude Code",
+    "Lovable",
+    "Bolt",
+    "v0",
+    "Gemini"
+  ],
+  "deliverables": {
+    "has_prompt": true,
+    "has_design_md": false,
+    "has_source_code": false,
+    "has_live_preview": false
+  },
+  "links": {},
+  "added_at": "2026-12-15",
+  "verified": "2026-12-15"
+}

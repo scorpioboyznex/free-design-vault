@@ -1,0 +1,37 @@
+{
+  "id": "neon-hud-command-palette",
+  "title": "Neon HUD Command Palette (⌘K)",
+  "description": "Modal pencarian instan ⌘K bergaya cyberpunk glassmorphism dengan keyboard navigation.",
+  "category": "components",
+  "subcategory": "navigation",
+  "industry": [
+    "SaaS",
+    "Developer Tools",
+    "Directory"
+  ],
+  "tone": "cyberpunk",
+  "price": "free",
+  "license": "MIT",
+  "stack": [
+    "React",
+    "TypeScript",
+    "Tailwind CSS"
+  ],
+  "compatible_with": [
+    "Cursor",
+    "Claude Code",
+    "Lovable",
+    "Bolt",
+    "v0",
+    "Gemini"
+  ],
+  "deliverables": {
+    "has_prompt": true,
+    "has_design_md": false,
+    "has_source_code": true,
+    "has_live_preview": false
+  },
+  "links": {},
+  "added_at": "2026-12-15",
+  "verified": "2026-12-15"
+}

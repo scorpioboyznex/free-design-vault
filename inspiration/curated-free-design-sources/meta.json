@@ -1,0 +1,40 @@
+{
+  "id": "curated-free-design-sources",
+  "title": "Curated Free Design & Prompt Directories",
+  "description": "Daftar terverifikasi situs & repo open-source gratis untuk inspirasi UI, animated backgrounds, 3D prompts, dan DESIGN.md.",
+  "category": "inspiration",
+  "subcategory": "directories",
+  "industry": [
+    "Design",
+    "Frontend",
+    "AI Engineering"
+  ],
+  "tone": "mixed",
+  "price": "free",
+  "license": "MIT",
+  "stack": [
+    "Web",
+    "GitHub",
+    "React",
+    "Three.js"
+  ],
+  "compatible_with": [
+    "Cursor",
+    "Claude Code",
+    "Lovable",
+    "Bolt",
+    "v0",
+    "Gemini"
+  ],
+  "deliverables": {
+    "has_prompt": true,
+    "has_design_md": false,
+    "has_source_code": false,
+    "has_live_preview": false
+  },
+  "links": {
+    "original_creator": "https://reactbits.dev/"
+  },
+  "added_at": "2026-12-15",
+  "verified": "2026-12-15"
+}

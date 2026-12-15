@@ -1,0 +1,38 @@
+{
+  "id": "cyber-blue-perspective-grid",
+  "title": "Cyber Blue Perspective Grid",
+  "description": "Background grid cyberpunk biru menyala dengan animasi perspektif tak terbatas dan horizon bloom.",
+  "category": "backgrounds",
+  "subcategory": "css-animated-grid",
+  "industry": [
+    "SaaS",
+    "AI Products",
+    "Portfolio",
+    "Gaming"
+  ],
+  "tone": "cyberpunk",
+  "price": "free",
+  "license": "MIT",
+  "stack": [
+    "React",
+    "Tailwind CSS",
+    "CSS Animations"
+  ],
+  "compatible_with": [
+    "Cursor",
+    "Claude Code",
+    "Lovable",
+    "Bolt",
+    "v0",
+    "Gemini"
+  ],
+  "deliverables": {
+    "has_prompt": true,
+    "has_design_md": false,
+    "has_source_code": true,
+    "has_live_preview": false
+  },
+  "links": {},
+  "added_at": "2026-12-15",
+  "verified": "2026-12-15"
+}

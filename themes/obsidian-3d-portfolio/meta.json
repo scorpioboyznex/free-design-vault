@@ -1,0 +1,38 @@
+{
+  "id": "obsidian-3d-portfolio",
+  "title": "Obsidian 3D Dev Portfolio",
+  "description": "Portofolio developer interaktif dengan 3D floating prism, showcase proyek horizontal, dan terminal bio.",
+  "category": "themes",
+  "subcategory": "portfolio",
+  "industry": [
+    "Portfolio",
+    "Creative Studio",
+    "Engineering"
+  ],
+  "tone": "3d",
+  "price": "free",
+  "license": "MIT",
+  "stack": [
+    "Next.js",
+    "TypeScript",
+    "React Three Fiber",
+    "GSAP"
+  ],
+  "compatible_with": [
+    "Cursor",
+    "Claude Code",
+    "Lovable",
+    "Bolt",
+    "v0",
+    "Gemini"
+  ],
+  "deliverables": {
+    "has_prompt": true,
+    "has_design_md": true,
+    "has_source_code": false,
+    "has_live_preview": false
+  },
+  "links": {},
+  "added_at": "2026-12-15",
+  "verified": "2026-12-15"
+}

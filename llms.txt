@@ -1,0 +1,4 @@
+# free-design-vault
+> Curated free website themes, original design prompts, backgrounds, inspiration and tools — every entry with a clear license, attribution rule and verification date. By Scorpio Boyz Nex. Silent. Loyal. Next.
+Categories: themes/ prompts/ backgrounds/ inspiration/ tools/. Machine-readable index: entries.json.
+Original prompts in this repo are clean-room and MIT licensed. External assets are linked to their official source, never rehosted; their own licenses apply.

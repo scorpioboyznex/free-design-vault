@@ -1,0 +1,37 @@
+{
+  "id": "neural-pulse-particles",
+  "title": "Neural Pulse Blue Particles",
+  "description": "Canvas HTML5 interaktif dengan jaringan partikel neon biru yang tersambung dinamis ke kursor.",
+  "category": "backgrounds",
+  "subcategory": "canvas-particles",
+  "industry": [
+    "AI Products",
+    "Developer Tools",
+    "Portfolio"
+  ],
+  "tone": "cyberpunk",
+  "price": "free",
+  "license": "MIT",
+  "stack": [
+    "React",
+    "TypeScript",
+    "HTML5 Canvas"
+  ],
+  "compatible_with": [
+    "Cursor",
+    "Claude Code",
+    "Lovable",
+    "Bolt",
+    "v0",
+    "Gemini"
+  ],
+  "deliverables": {
+    "has_prompt": true,
+    "has_design_md": false,
+    "has_source_code": true,
+    "has_live_preview": false
+  },
+  "links": {},
+  "added_at": "2026-12-15",
+  "verified": "2026-12-15"
+}

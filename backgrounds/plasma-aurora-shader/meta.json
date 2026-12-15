@@ -1,0 +1,37 @@
+{
+  "id": "plasma-aurora-shader",
+  "title": "Electric Cyan Plasma Aurora",
+  "description": "Background aurora plasma biru elektrik berlapis dengan noise texture halus dan animasi drift 60fps.",
+  "category": "backgrounds",
+  "subcategory": "aurora-gradient",
+  "industry": [
+    "SaaS",
+    "AI Products",
+    "Creative Studio"
+  ],
+  "tone": "cyberpunk",
+  "price": "free",
+  "license": "MIT",
+  "stack": [
+    "React",
+    "Tailwind CSS",
+    "CSS"
+  ],
+  "compatible_with": [
+    "Cursor",
+    "Claude Code",
+    "Lovable",
+    "Bolt",
+    "v0",
+    "Gemini"
+  ],
+  "deliverables": {
+    "has_prompt": true,
+    "has_design_md": false,
+    "has_source_code": true,
+    "has_live_preview": false
+  },
+  "links": {},
+  "added_at": "2026-12-15",
+  "verified": "2026-12-15"
+}

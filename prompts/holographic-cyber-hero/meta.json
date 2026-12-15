@@ -1,0 +1,38 @@
+{
+  "id": "holographic-cyber-hero",
+  "title": "Holographic Cyber Orb Hero",
+  "description": "Prompt hero section full-viewport dengan 3D glowing blue orb, HUD corner brackets, dan typography reveal.",
+  "category": "prompts",
+  "subcategory": "3d-hero",
+  "industry": [
+    "AI Products",
+    "SaaS",
+    "Web3"
+  ],
+  "tone": "cyberpunk",
+  "price": "free",
+  "license": "MIT",
+  "stack": [
+    "Next.js",
+    "Three.js",
+    "Tailwind CSS",
+    "Framer Motion"
+  ],
+  "compatible_with": [
+    "Cursor",
+    "Claude Code",
+    "Lovable",
+    "Bolt",
+    "v0",
+    "Gemini"
+  ],
+  "deliverables": {
+    "has_prompt": true,
+    "has_design_md": true,
+    "has_source_code": false,
+    "has_live_preview": false
+  },
+  "links": {},
+  "added_at": "2026-12-15",
+  "verified": "2026-12-15"
+}

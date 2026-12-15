@@ -1,0 +1,37 @@
+{
+  "id": "cyber-glitch-cta-button",
+  "title": "Cyber Glow CTA Button",
+  "description": "Tombol CTA neon cyan dengan sudut chamfered, efek cahaya hover, dan animasi scan sheen.",
+  "category": "components",
+  "subcategory": "buttons",
+  "industry": [
+    "SaaS",
+    "Gaming",
+    "Portfolio"
+  ],
+  "tone": "cyberpunk",
+  "price": "free",
+  "license": "MIT",
+  "stack": [
+    "React",
+    "TypeScript",
+    "Tailwind CSS"
+  ],
+  "compatible_with": [
+    "Cursor",
+    "Claude Code",
+    "Lovable",
+    "Bolt",
+    "v0",
+    "Gemini"
+  ],
+  "deliverables": {
+    "has_prompt": true,
+    "has_design_md": false,
+    "has_source_code": true,
+    "has_live_preview": false
+  },
+  "links": {},
+  "added_at": "2026-12-15",
+  "verified": "2026-12-15"
+}

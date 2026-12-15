@@ -1,0 +1,36 @@
+{
+  "id": "bento-telemetry-pricing",
+  "title": "Neon Telemetry Bento Pricing",
+  "description": "Prompt section pricing 3-tier dengan efek spotlight mengikuti kursor, toggle bulanan/tahunan, dan neon border beam.",
+  "category": "prompts",
+  "subcategory": "pricing-section",
+  "industry": [
+    "SaaS",
+    "Developer Tools"
+  ],
+  "tone": "cyberpunk",
+  "price": "free",
+  "license": "MIT",
+  "stack": [
+    "React",
+    "Tailwind CSS",
+    "Framer Motion"
+  ],
+  "compatible_with": [
+    "Cursor",
+    "Claude Code",
+    "Lovable",
+    "Bolt",
+    "v0",
+    "Gemini"
+  ],
+  "deliverables": {
+    "has_prompt": true,
+    "has_design_md": false,
+    "has_source_code": false,
+    "has_live_preview": false
+  },
+  "links": {},
+  "added_at": "2026-12-15",
+  "verified": "2026-12-15"
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "name": "CyberGrid AI SaaS Starter",
+    "category": "themes",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/themes/cybergrid-saas-starter",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Landing page SaaS bertema Blue Glowing Cyberpunk dengan hero 3D orbital, bento metrics, dan neon pricing.",
+    "source": "original"
+  },
+  {
+    "name": "Kinetix Cafe & Culinary Showcase",
+    "category": "themes",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/themes/kinetix-umkm-cafe",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Landing page F&B / kafe modern dengan menu interaktif, galeri parallax, dan integrasi order WhatsApp.",
+    "source": "original"
+  },
+  {
+    "name": "Obsidian 3D Dev Portfolio",
+    "category": "themes",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/themes/obsidian-3d-portfolio",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Portofolio developer interaktif dengan 3D floating prism, showcase proyek horizontal, dan terminal bio.",
+    "source": "original"
+  },
+  {
+    "name": "Holographic Cyber Orb Hero",
+    "category": "prompts",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/holographic-cyber-hero",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Prompt hero section full-viewport dengan 3D glowing blue orb, HUD corner brackets, dan typography reveal.",
+    "source": "original"
+  },
+  {
+    "name": "Neon Telemetry Bento Pricing",
+    "category": "prompts",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/bento-telemetry-pricing",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Prompt section pricing 3-tier dengan efek spotlight mengikuti kursor, toggle bulanan/tahunan, dan neon border beam.",
+    "source": "original"
+  },
+  {
+    "name": "Scroll-Driven 3D Product Film",
+    "category": "prompts",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/prompts/scroll-cinematic-showcase",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Prompt section scroll-pinning sinematik dengan rotasi objek 3D yang tersinkronisasi dengan narasi fitur.",
+    "source": "original"
+  },
+  {
+    "name": "Cyber Blue Perspective Grid",
+    "category": "backgrounds",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/cyber-blue-perspective-grid",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Background grid cyberpunk biru menyala dengan animasi perspektif tak terbatas dan horizon bloom.",
+    "source": "original"
+  },
+  {
+    "name": "Neural Pulse Blue Particles",
+    "category": "backgrounds",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/neural-pulse-particles",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Canvas HTML5 interaktif dengan jaringan partikel neon biru yang tersambung dinamis ke kursor.",
+    "source": "original"
+  },
+  {
+    "name": "Electric Cyan Plasma Aurora",
+    "category": "backgrounds",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/backgrounds/plasma-aurora-shader",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Background aurora plasma biru elektrik berlapis dengan noise texture halus dan animasi drift 60fps.",
+    "source": "original"
+  },
+  {
+    "name": "Cyber Glow CTA Button",
+    "category": "tools",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/cyber-glitch-cta-button",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Tombol CTA neon cyan dengan sudut chamfered, efek cahaya hover, dan animasi scan sheen.",
+    "source": "original"
+  },
+  {
+    "name": "Neon HUD Command Palette (⌘K)",
+    "category": "tools",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/tools/neon-hud-command-palette",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Modal pencarian instan ⌘K bergaya cyberpunk glassmorphism dengan keyboard navigation.",
+    "source": "original"
+  },
+  {
+    "name": "Curated Free Design & Prompt Directories",
+    "category": "inspiration",
+    "url": "https://github.com/scorpioboyznex/free-design-vault/tree/main/inspiration/curated-free-design-sources",
+    "license": "MIT (original, this repo)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Daftar terverifikasi situs & repo open-source gratis untuk inspirasi UI, animated backgrounds, 3D prompts, dan DESIGN.md.",
+    "source": "original"
+  },
+  {
+    "name": "shadcn/ui",
+    "category": "themes",
+    "url": "https://ui.shadcn.com",
+    "license": "MIT",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Copy-paste React components you own, Tailwind + Radix.",
+    "source": "external"
+  },
+  {
+    "name": "daisyUI",
+    "category": "themes",
+    "url": "https://daisyui.com",
+    "license": "MIT",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Tailwind CSS component library with themes.",
+    "source": "external"
+  },
+  {
+    "name": "Flowbite",
+    "category": "themes",
+    "url": "https://flowbite.com",
+    "license": "MIT (core)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Tailwind components; core open source, Pro is paid — check per component.",
+    "source": "external"
+  },
+  {
+    "name": "AstroPaper",
+    "category": "themes",
+    "url": "https://astro-paper.pages.dev",
+    "license": "MIT",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Minimal accessible Astro blog theme.",
+    "source": "external"
+  },
+  {
+    "name": "Hugo PaperMod",
+    "category": "themes",
+    "url": "https://github.com/adityatelange/hugo-PaperMod",
+    "license": "MIT",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Fast Hugo theme, dark mode, search.",
+    "source": "external"
+  },
+  {
+    "name": "Nextra",
+    "category": "themes",
+    "url": "https://nextra.site",
+    "license": "MIT",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Next.js docs/blog framework theme.",
+    "source": "external"
+  },
+  {
+    "name": "Astro Starlight",
+    "category": "themes",
+    "url": "https://starlight.astro.build",
+    "license": "MIT",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Documentation theme for Astro.",
+    "source": "external"
+  },
+  {
+    "name": "Unsplash",
+    "category": "backgrounds",
+    "url": "https://unsplash.com/license",
+    "license": "Unsplash License",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Free photos incl. commercial use; attribution appreciated, not required.",
+    "source": "external"
+  },
+  {
+    "name": "Pexels",
+    "category": "backgrounds",
+    "url": "https://www.pexels.com/license/",
+    "license": "Pexels License",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Free photos/videos; attribution not required.",
+    "source": "external"
+  },
+  {
+    "name": "Pixabay",
+    "category": "backgrounds",
+    "url": "https://pixabay.com/service/license-summary/",
+    "license": "Pixabay Content License",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Free images/videos; check per-asset restrictions.",
+    "source": "external"
+  },
+  {
+    "name": "Hero Patterns",
+    "category": "backgrounds",
+    "url": "https://heropatterns.com",
+    "license": "CC BY 4.0",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "Repeatable SVG background patterns; attribution required.",
+    "source": "external"
+  },
+  {
+    "name": "unDraw",
+    "category": "backgrounds",
+    "url": "https://undraw.co/license",
+    "license": "unDraw License (free, no attribution)",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Open-source illustrations, recolorable.",
+    "source": "external"
+  },
+  {
+    "name": "Open Peeps",
+    "category": "backgrounds",
+    "url": "https://www.openpeeps.com",
+    "license": "CC0",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Hand-drawn people illustration library.",
+    "source": "external"
+  },
+  {
+    "name": "Awwwards",
+    "category": "inspiration",
+    "url": "https://awwwards.com",
+    "license": "Inspiration only — no reuse rights",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "Award-winning site gallery. Look, learn, do not copy assets.",
+    "source": "external"
+  },
+  {
+    "name": "Godly",
+    "category": "inspiration",
+    "url": "https://godly.website",
+    "license": "Inspiration only — no reuse rights",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "Curated web design inspiration.",
+    "source": "external"
+  },
+  {
+    "name": "Land-book",
+    "category": "inspiration",
+    "url": "https://land-book.com",
+    "license": "Inspiration only — no reuse rights",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "Landing page gallery.",
+    "source": "external"
+  },
+  {
+    "name": "SiteInspire",
+    "category": "inspiration",
+    "url": "https://www.siteinspire.com",
+    "license": "Inspiration only — no reuse rights",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "Curated website showcase.",
+    "source": "external"
+  },
+  {
+    "name": "One Page Love",
+    "category": "inspiration",
+    "url": "https://onepagelove.com",
+    "license": "Inspiration only — no reuse rights",
+    "attribution_required": true,
+    "verified": "2026-12-15",
+    "description": "One-page website gallery.",
+    "source": "external"
+  },
+  {
+    "name": "Lucide",
+    "category": "tools",
+    "url": "https://lucide.dev/license",
+    "license": "ISC",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Clean consistent icon set.",
+    "source": "external"
+  },
+  {
+    "name": "Heroicons",
+    "category": "tools",
+    "url": "https://heroicons.com",
+    "license": "MIT",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "SVG icons by Tailwind team.",
+    "source": "external"
+  },
+  {
+    "name": "Simple Icons",
+    "category": "tools",
+    "url": "https://simpleicons.org",
+    "license": "CC0 (icons); trademarks belong to owners",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Brand icons; respect trademark rules.",
+    "source": "external"
+  },
+  {
+    "name": "Fontsource",
+    "category": "tools",
+    "url": "https://fontsource.org",
+    "license": "OFL / per-font open license",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "Self-host open fonts via npm.",
+    "source": "external"
+  },
+  {
+    "name": "Squoosh",
+    "category": "tools",
+    "url": "https://squoosh.app",
+    "license": "Apache-2.0",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "In-browser image compression.",
+    "source": "external"
+  },
+  {
+    "name": "SVGOMG",
+    "category": "tools",
+    "url": "https://jakearchibald.github.io/svgomg/",
+    "license": "MIT",
+    "attribution_required": false,
+    "verified": "2026-12-15",
+    "description": "SVG optimizer in the browser.",
+    "source": "external"
+  }
+]

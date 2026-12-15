@@ -1,0 +1,37 @@
+{
+  "id": "kinetix-umkm-cafe",
+  "title": "Kinetix Cafe & Culinary Showcase",
+  "description": "Landing page F&B / kafe modern dengan menu interaktif, galeri parallax, dan integrasi order WhatsApp.",
+  "category": "themes",
+  "subcategory": "fnb-local-business",
+  "industry": [
+    "Food & Drink",
+    "UMKM",
+    "Local Business"
+  ],
+  "tone": "dark",
+  "price": "free",
+  "license": "MIT",
+  "stack": [
+    "Next.js",
+    "Tailwind CSS",
+    "Framer Motion"
+  ],
+  "compatible_with": [
+    "Cursor",
+    "Claude Code",
+    "Lovable",
+    "Bolt",
+    "v0",
+    "Gemini"
+  ],
+  "deliverables": {
+    "has_prompt": true,
+    "has_design_md": true,
+    "has_source_code": false,
+    "has_live_preview": false
+  },
+  "links": {},
+  "added_at": "2026-12-15",
+  "verified": "2026-12-15"
+}
